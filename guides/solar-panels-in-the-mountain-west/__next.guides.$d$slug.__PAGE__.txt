@@ -1,0 +1,286 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/05tv_c6ka80yb.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+c:"/_next/static/chunks/0wgk3f4bn2k7c.js"
+d:I[22016,["$3","$c"],""]
+18:"ViewportBoundary"
+19:I[97367,["$3"],"$18"]
+1a:"MetadataBoundary"
+1b:I[97367,["$3"],"$1a"]
+1c:"$Sreact.suspense"
+1d:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","article",null,{"id":"top","children":[["$","div",null,{"className":"read-progress","aria-hidden":"true"}],[["$","nav",null,{"aria-label":"Breadcrumb","className":"mb-5 text-sm text-muted","children":["$","ol",null,{"className":"flex flex-wrap items-center gap-x-1.5 gap-y-1","children":[["$","li","/",{"className":"flex items-center gap-1.5 ","children":[false,["$","$Ld",null,{"href":"/","className":"py-1 no-underline hover:text-ink","children":"Home"}]]}],["$","li","/guides/",{"className":"flex items-center gap-1.5 ","children":[["$","svg",null,{"width":"6","height":"10","viewBox":"0 0 6 10","aria-hidden":"true","className":"opacity-50","children":["$","path",null,{"d":"M1 1l4 4-4 4","fill":"none","stroke":"currentColor","strokeWidth":"1.4"}]}],["$","$Ld",null,{"href":"/guides/","className":"py-1 no-underline hover:text-ink","children":"Guides"}]]}],["$","li","/guides/topic/solar-payback/",{"className":"flex items-center gap-1.5 ","children":[["$","svg",null,{"width":"6","height":"10","viewBox":"0 0 6 10","aria-hidden":"true","className":"opacity-50","children":["$","path",null,{"d":"M1 1l4 4-4 4","fill":"none","stroke":"currentColor","strokeWidth":"1.4"}]}],["$","$Ld",null,{"href":"/guides/topic/solar-payback/","className":"py-1 no-underline hover:text-ink","children":"Solar payback"}]]}],["$","li","/guides/solar-panels-in-the-mountain-west/",{"className":"flex items-center gap-1.5 max-sm:hidden","children":[["$","svg",null,{"width":"6","height":"10","viewBox":"0 0 6 10","aria-hidden":"true","className":"opacity-50","children":["$","path",null,{"d":"M1 1l4 4-4 4","fill":"none","stroke":"currentColor","strokeWidth":"1.4"}]}],["$","span",null,{"aria-current":"page","className":"text-ink-2","children":"Solar Panels in the Mountain West: Payback by State"}]]}]]}]}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://roofpayback.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Guides\",\"item\":\"https://roofpayback.com/guides/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Solar payback\",\"item\":\"https://roofpayback.com/guides/topic/solar-payback/\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Solar Panels in the Mountain West: Payback by State\",\"item\":\"https://roofpayback.com/guides/solar-panels-in-the-mountain-west/\"}]}"}}]],false,["$","header",null,{"className":"max-w-4xl","children":[["$","p",null,{"className":"kicker","children":["$","$Ld",null,{"className":"no-underline hover:text-brand","href":"/guides/topic/solar-payback/","children":"Solar payback"}]}],["$","h1",null,{"className":"h-page mt-4","children":"Solar Panels in the Mountain West: Payback by State"}],["$","p",null,{"className":"lede mt-5","children":"Eight Mountain states compared: solar payback with September 2026 prices, why right-sizing matters in the sunny south, and what monthly credits cost Idaho."}],["$","p",null,{"className":"mt-6 flex flex-wrap items-center gap-x-3 gap-y-1 border-y-2 border-ink py-2.5 font-mono text-[0.7rem] uppercase tracking-wider text-ink-2","children":[["$","span",null,{"children":["Published ",["$","time",null,{"dateTime":"2026-11-04","children":"November 4, 2026"}]]}],[["$","span",null,{"aria-hidden":"true","children":"·"}],["$","span",null,{"children":["Updated ",["$","time",null,{"dateTime":"2026-12-02","children":"December 2, 2026"}]]}]],["$","span",null,{"aria-hidden":"true","children":"·"}],["$","$Ld",null,{"href":"/methodology/","className":"no-underline hover:text-brand","children":["Prices: EIA ","September 2026"]}],["$","span",null,{"aria-hidden":"true","children":"·"}],["$","span",null,{"children":[7," min read"]}],[["$","span",null,{"aria-hidden":"true","children":"·"}],["$","span",null,{"children":"RoofPayback editorial"}]],[["$","span",null,{"aria-hidden":"true","children":"·"}],["$","$Ld",null,{"href":"/editorial-policy/","className":"no-underline hover:text-brand","children":"Figures checked against EIA and PVWatts data"}]]]}],"$Le"]}],"$Lf","$L10","$L11","$L12","$L13","$L14"]}],["$L15"],"$L16"]}],"p":"$@17","v":null,"s":"$8"}}]]
+9:[["children",{"s":{"n":"slug","t":"d","k":"solar-panels-in-the-mountain-west","s":["topic"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$7","s":"$8"},"c":"$Qb"}]]
+1:[["children",{"s":"guides","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#efebe1","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#121413","media":"(prefers-color-scheme: dark)"}]]}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Solar Panels in the Mountain West: Payback by State | RoofPayback"}],["$","meta","1",{"name":"description","content":"Eight Mountain states compared: solar payback with September 2026 prices, why right-sizing matters in the sunny south, and what monthly credits cost Idaho."}],["$","meta","2",{"name":"robots","content":"index, follow, max-image-preview:large, max-snippet:-1"}],["$","meta","3",{"name":"google-adsense-account","content":"ca-pub-1368227516860314"}],["$","link","4",{"rel":"canonical","href":"https://roofpayback.com/guides/solar-panels-in-the-mountain-west/"}],["$","link","5",{"rel":"alternate","hrefLang":"en-US","href":"https://roofpayback.com/guides/solar-panels-in-the-mountain-west/"}],["$","link","6",{"rel":"alternate","hrefLang":"x-default","href":"https://roofpayback.com/guides/solar-panels-in-the-mountain-west/"}],["$","link","7",{"rel":"alternate","type":"application/rss+xml","href":"https://roofpayback.com/feed.xml","title":"RoofPayback blog"}],["$","meta","8",{"property":"og:title","content":"Solar Panels in the Mountain West: Payback by State"}],["$","meta","9",{"property":"og:description","content":"Eight Mountain states compared: solar payback with September 2026 prices, why right-sizing matters in the sunny south, and what monthly credits cost Idaho."}],["$","meta","10",{"property":"og:url","content":"https://roofpayback.com/guides/solar-panels-in-the-mountain-west/"}],["$","meta","11",{"property":"og:site_name","content":"RoofPayback"}],["$","meta","12",{"property":"og:locale","content":"en_US"}],["$","meta","13",{"property":"og:image","content":"https://roofpayback.com/photos/reserve-solar-visitor-center-arizona-og.jpg"}],["$","meta","14",{"property":"og:image:width","content":"1200"}],["$","meta","15",{"property":"og:image:height","content":"630"}],["$","meta","16",{"property":"og:image:alt","content":"Solar panels on the roof of the Grand Canyon visitor center in Arizona"}],["$","meta","17",{"property":"og:type","content":"article"}],["$","meta","18",{"property":"article:published_time","content":"2026-11-04"}],["$","meta","19",{"property":"article:modified_time","content":"2026-12-02"}],["$","meta","20",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","21",{"name":"twitter:title","content":"Solar Panels in the Mountain West: Payback by State"}],["$","meta","22",{"name":"twitter:description","content":"Eight Mountain states compared: solar payback with September 2026 prices, why right-sizing matters in the sunny south, and what monthly credits cost Idaho."}],["$","meta","23",{"name":"twitter:image","content":"https://roofpayback.com/photos/reserve-solar-visitor-center-arizona-og.jpg"}],["$","link","24",{"rel":"icon","href":"/favicon.ico?favicon.22-z5unlp2wxt.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","25",{"rel":"icon","href":"/icon.svg?icon.17yaby5adj_yx.svg","sizes":"any","type":"image/svg+xml"}],["$","link","26",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.1735pht5mccz5.png","sizes":"180x180","type":"image/png"}],["$","$L1d","27",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1e","v":null,"s":"$8"}},"a":"$@1f","u":"$@20","b":"ApPMKGCTUCh859sRzZoQ2"}
+21:"$Sreact.view_transition"
+22:I[26029,["$3","$c"],"TocNav"]
+2e:I[12491,["$3","$c"],"GuideDock"]
+2f:I[1653,["$3","$c"],"TableSort"]
+37:I[97367,["$3"],"OutletBoundary"]
+:HL["/photos/reserve-solar-visitor-center-arizona.webp","image",{"imageSrcSet":"/photos/reserve-solar-visitor-center-arizona-card.webp 640w, /photos/reserve-solar-visitor-center-arizona-sm.webp 768w, /photos/reserve-solar-visitor-center-arizona-md.webp 1024w, /photos/reserve-solar-visitor-center-arizona.webp 1600w","imageSizes":"(min-width: 1152px) 1152px, 100vw","fetchPriority":"high"}]
+e:["$","p",null,{"className":"flex flex-wrap items-center gap-2 font-mono text-[0.7rem] uppercase tracking-wider text-ink-2 mt-3","children":[["$","svg",null,{"width":18,"height":18,"viewBox":"0 0 40 40","aria-hidden":"true","className":"shrink-0","children":[["$","circle",null,{"cx":"20","cy":"20","r":"18","fill":"none","stroke":"currentColor","strokeWidth":"2.5","strokeDasharray":"3 2.2"}],["$","circle",null,{"cx":"20","cy":"20","r":"12.5","fill":"var(--brand)"}],["$","path",null,{"d":"M14.5 20.5l3.8 3.8 7.4-8","fill":"none","stroke":"var(--on-brand)","strokeWidth":"3","strokeLinecap":"round","strokeLinejoin":"round"}]]}],["$","span",null,{"children":["Official data: ","EIA · DOE · IRS"," · ",["$","$Ld",null,{"href":"/methodology/","className":"link normal-case","children":"how we check"}]]}]]}]
+f:["$","figure",null,{"className":"mt-8","children":[["$","$21",null,{"name":"photo-solar-panels-in-the-mountain-west","share":"morph","default":"none","children":["$","img",null,{"src":"/photos/reserve-solar-visitor-center-arizona.webp","srcSet":"/photos/reserve-solar-visitor-center-arizona-card.webp 640w, /photos/reserve-solar-visitor-center-arizona-sm.webp 768w, /photos/reserve-solar-visitor-center-arizona-md.webp 1024w, /photos/reserve-solar-visitor-center-arizona.webp 1600w","sizes":"(min-width: 1152px) 1152px, 100vw","width":1600,"height":900,"alt":"Solar panels on the roof of the Grand Canyon visitor center in Arizona","fetchPriority":"high","decoding":"async","className":"aspect-[16/9] w-full bg-surface-2 object-cover"}]}],["$","figcaption",null,{"className":"mt-2 border-l-2 border-brand pl-3 font-mono text-[0.68rem] leading-relaxed text-muted","children":["Solar panels on the roof of the Grand Canyon visitor center in Arizona",". ","Photo: Grand Canyon National Park"," · ",["$","a",null,{"className":"link","href":"https://commons.wikimedia.org/wiki/File:Grand_Canyon_Visitor_Center_Photovoltaic_Panels_(5530399894).jpg","rel":"noopener license","target":"_blank","children":"Public domain"}]," · cropped · ",["$","a",null,{"className":"link","href":"https://commons.wikimedia.org/wiki/File:Grand_Canyon_Visitor_Center_Photovoltaic_Panels_(5530399894).jpg","rel":"noopener","target":"_blank","children":"Wikimedia Commons"}]]}]]}]
+23:T158a,<section class="short-answer" aria-labelledby="answer-label"><p class="short-answer-label" id="answer-label">At a glance</p>
+<p>The eight states of the Census Bureau&#39;s Mountain division have strong sun and power prices below the national average; the division averaged 15.17¢ per <a href="/glossary/#kilowatt-hour" class="gloss">kWh</a> in September 2026, against 18.17¢ for the U.S. How exports are credited splits the region. In Colorado, where Xcel Energy customers can keep credits at the full energy rate, our example system pays back in 11.9 years. In Utah, where Rocky Mountain Power puts new customers on <a href="/glossary/#net-billing" class="gloss">net billing</a>, our half-credit assumption gives 21.7 years.</p>
+<p>Two things set the region apart. In the sunny south, a typical home needs a smaller system than our example, so the standard figures understate how well solar can do there. In the north, summer produces so much more than winter that the way credits are settled matters more than anywhere outside the Pacific Northwest.</p>
+</section><h2 id="the-eight-states-side-by-side">The eight states side by side</h2>
+<p>Our example home: a 7 kW system at $24,500 using 10,500 kWh a year, no incentives, PVWatts output for one reference city per state, EIA residential prices for September 2026 (<a href="/methodology/">methodology</a>).</p>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Data table"><table>
+<thead>
+<tr>
+<th>State (city)</th>
+<th>Price (change from a year earlier)</th>
+<th>Output per kW</th>
+<th>Full credit</th>
+<th>Half credit</th>
+<th>Quarter credit</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Colorado (Denver)</td>
+<td>17.88¢ (+8.4%)</td>
+<td>1,595 kWh</td>
+<td>11.9 years</td>
+<td>16.1 years</td>
+<td>20 years</td>
+</tr>
+<tr>
+<td>New Mexico (Albuquerque)</td>
+<td>16.96¢ (+4.3%)</td>
+<td>1,779 kWh</td>
+<td>12.5 years</td>
+<td>15.7 years</td>
+<td>20 years</td>
+</tr>
+<tr>
+<td>Arizona (Phoenix)</td>
+<td>14.92¢ (-2.2%)</td>
+<td>1,755 kWh</td>
+<td>14 years</td>
+<td>17.8 years</td>
+<td>22.5 years</td>
+</tr>
+<tr>
+<td>Wyoming (Cheyenne)</td>
+<td>14.96¢ (-0.1%)</td>
+<td>1,533 kWh</td>
+<td>14.2 years</td>
+<td>19.4 years</td>
+<td>23.6 years</td>
+</tr>
+<tr>
+<td>Montana (Billings)</td>
+<td>15.69¢ (+7.2%)</td>
+<td>1,344 kWh</td>
+<td>15.3 years</td>
+<td>20.1 years</td>
+<td>23.8 years</td>
+</tr>
+<tr>
+<td>Idaho (Boise)</td>
+<td>14.39¢ (+15.1%)</td>
+<td>1,456 kWh</td>
+<td>15.4 years</td>
+<td>20.7 years</td>
+<td>24.9 years</td>
+</tr>
+<tr>
+<td>Nevada (Las Vegas)</td>
+<td>13.25¢ (-0.2%)</td>
+<td>1,753 kWh</td>
+<td>15.5 years</td>
+<td>19.8 years</td>
+<td>24.8 years</td>
+</tr>
+<tr>
+<td>Utah (Salt Lake City)</td>
+<td>13.41¢ (-4.4%)</td>
+<td>1,484 kWh</td>
+<td>16.1 years</td>
+<td>21.7 years</td>
+<td>not within 25 years</td>
+</tr>
+</tbody></table></div>
+<p>Idaho&#39;s 15.1% jump over the year was the largest in the region; Utah, Arizona, Nevada and Wyoming were flat or lower. The full-credit column is the realistic case only in Colorado, Montana and Wyoming; for the other five states, the table under &quot;How exports are credited&quot; below gives the column we use.</p>
+<h2 id="the-south-smaller-systems-than-our-example">The south: smaller systems than our example</h2>
+<p>Albuquerque, Phoenix and Las Vegas make 1,750 kWh or more per kW, so the 7 kW example system produces more than a 10,500 kWh home can use, and part of its surplus is lost at the yearly settlement. A system sized to the home does better. Using EIA-861M data for the average residential account (October 2025 to September 2026) and sizing to that use:</p>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Data table"><table>
+<thead>
+<tr>
+<th>State</th>
+<th>Average use per month</th>
+<th>Average bill per month</th>
+<th>Right-sized system</th>
+<th>Payback, full credit</th>
+<th>Example 7 kW</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>New Mexico</td>
+<td>662 kWh</td>
+<td>$102</td>
+<td>4 kW</td>
+<td>11.3 years</td>
+<td>12.5 years</td>
+</tr>
+<tr>
+<td>Colorado</td>
+<td>686 kWh</td>
+<td>$115</td>
+<td>5 kW</td>
+<td>11.8 years</td>
+<td>11.9 years</td>
+</tr>
+<tr>
+<td>Utah</td>
+<td>793 kWh</td>
+<td>$105</td>
+<td>6 kW</td>
+<td>16.2 years</td>
+<td>16.1 years</td>
+</tr>
+<tr>
+<td>Wyoming</td>
+<td>822 kWh</td>
+<td>$115</td>
+<td>6 kW</td>
+<td>14.3 years</td>
+<td>14.2 years</td>
+</tr>
+<tr>
+<td>Montana</td>
+<td>824 kWh</td>
+<td>$115</td>
+<td>7 kW</td>
+<td>15.3 years</td>
+<td>15.3 years</td>
+</tr>
+<tr>
+<td>Idaho</td>
+<td>901 kWh</td>
+<td>$116</td>
+<td>7 kW</td>
+<td>15.4 years</td>
+<td>15.4 years</td>
+</tr>
+<tr>
+<td>Nevada</td>
+<td>913 kWh</td>
+<td>$123</td>
+<td>6 kW</td>
+<td>14.1 years</td>
+<td>15.5 years</td>
+</tr>
+<tr>
+<td>Arizona</td>
+<td>1,060 kWh</td>
+<td>$163</td>
+<td>7 kW</td>
+<td>12.5 years</td>
+<td>14 years</td>
+</tr>
+</tbody></table></div>
+<p>In Nevada a right-sized 6 kW system pays back 1.4 years sooner than the 7 kW example; in Arizona, where the average home uses more than our example, the same 7 kW system pays back 1.5 years sooner because more of its output is used. In the northern states the two figures barely differ. These <a href="/glossary/#payback" class="gloss">paybacks</a> assume full credit; in Arizona, Nevada and New Mexico, where some or all exports earn less than retail, a smaller system also exports less of its output. If you live in the desert Southwest, size from your bills rather than from a neighbor&#39;s system; <a href="/guides/how-many-solar-panels-do-i-need/">how many solar panels do I need</a> walks through it.</p>
+10:["$","div",null,{"className":"mt-10 grid gap-10 lg:grid-cols-[minmax(0,1fr)_15rem]","children":[["$","div",null,{"className":"min-w-0","children":[["$","$L22",null,{"items":[{"id":"the-eight-states-side-by-side","text":"The eight states side by side"},{"id":"the-south-smaller-systems-than-our-example","text":"The south: smaller systems than our example"},{"id":"the-north-winter-and-how-credits-are-settled","text":"The north: winter and how credits are settled"},{"id":"how-exports-are-credited","text":"How exports are credited"},{"id":"price-trends","text":"Price trends"},{"id":"before-you-take-the-numbers-home","text":"Before you take the numbers home"}],"variant":"mobile","minutes":7}],["$","div",null,{"className":"prose","data-sortable":"","dangerouslySetInnerHTML":{"__html":"$23"}}],"$L24","$L25","$L26","$L27","$L28",false,"$L29","$L2a","$L2b","$L2c"]}],"$L2d"]}]
+11:["$","$L2e",null,{"hasToc":true}]
+12:["$","$L2f",null,{}]
+13:["$","nav",null,{"aria-label":"More articles","className":"mt-20","children":[["$","div",null,{"className":"flex items-baseline justify-between gap-4 border-b-2 border-ink pb-2","children":[["$","h2",null,{"className":"kicker","children":"Keep reading"}],["$","$Ld",null,{"href":"/guides/","className":"font-mono text-[0.72rem] uppercase tracking-wider no-underline hover:text-brand","children":"All articles →"}]]}],["$","ul",null,{"className":"mt-6 grid gap-6 md:grid-cols-3","children":[["$","li","solar-panels-in-the-south-central-states",{"children":["$","div",null,{"className":"reveal h-full","children":["$","$Ld",null,{"href":"/guides/solar-panels-in-the-south-central-states/","className":"group flex h-full flex-col no-underline ","children":[["$","div",null,{"className":"relative aspect-[16/9] overflow-hidden bg-surface-2","children":[["$","$21",null,{"name":"photo-solar-panels-in-the-south-central-states","share":"morph","default":"none","children":["$","img",null,{"src":"/photos/house-roof-louisiana-card.webp","srcSet":"/photos/house-roof-louisiana-card.webp 640w, /photos/house-roof-louisiana-sm.webp 768w, /photos/house-roof-louisiana-md.webp 1024w","sizes":"(min-width: 1024px) 360px, (min-width: 640px) 50vw, 100vw","alt":"","width":640,"height":360,"loading":"lazy","decoding":"async","className":"absolute inset-0 h-full w-full object-cover grayscale-[15%] transition duration-500 group-hover:scale-[1.03] group-hover:grayscale-0 motion-reduce:transition-none"}]}],["$","span",null,{"className":"absolute bottom-0 left-0 bg-ink px-2 py-1 font-mono text-[0.66rem] uppercase tracking-wider text-paper","children":"Solar payback"}]]}],["$","div",null,{"className":"flex flex-1 flex-col border-t-2 border-ink mt-3 pt-3","children":[["$","p",null,{"className":"flex flex-wrap items-center gap-x-2 font-mono text-[0.68rem] uppercase tracking-wider text-muted","children":[false,["$","time",null,{"dateTime":"2026-11-12","children":"Nov 12, 2026"}],["$","span",null,{"aria-hidden":"true","children":"·"}],["$","span",null,{"children":[5," min"]}]]}],["$","h3",null,{"className":"mt-2 font-display font-extrabold leading-[1.02] group-hover:text-brand text-[1.35rem] [font-stretch:78%]","children":"Solar Panels in the South Central States: TX, OK, AR, LA"}],["$","p",null,{"className":"mt-2 font-serif text-ink-2 line-clamp-3 text-[0.98rem]","children":"Texas, Oklahoma, Arkansas and Louisiana compared with September 2026 prices, and how a smaller system recovers payback when exports earn avoided cost."}],["$","span",null,{"className":"mt-auto pt-3 font-mono text-[0.7rem] uppercase tracking-wider text-ink group-hover:text-brand","children":"Read →"}]]}]]}]}]}],["$","li","solar-panel-cost-by-state",{"children":["$","div",null,{"className":"reveal h-full","children":["$","$Ld",null,{"href":"/guides/solar-panel-cost-by-state/","className":"group flex h-full flex-col no-underline ","children":[["$","div",null,{"className":"relative aspect-[16/9] overflow-hidden bg-surface-2","children":[["$","$21",null,{"name":"photo-solar-panel-cost-by-state","share":"morph","default":"none","children":["$","img",null,{"src":"/photos/installer-harness-georgia-card.webp","srcSet":"/photos/installer-harness-georgia-card.webp 640w, /photos/installer-harness-georgia-sm.webp 768w, /photos/installer-harness-georgia-md.webp 1024w","sizes":"(min-width: 1024px) 360px, (min-width: 640px) 50vw, 100vw","alt":"","width":640,"height":360,"loading":"lazy","decoding":"async","className":"absolute inset-0 h-full w-full object-cover grayscale-[15%] transition duration-500 group-hover:scale-[1.03] group-hover:grayscale-0 motion-reduce:transition-none"}]}],["$","span",null,{"className":"absolute bottom-0 left-0 bg-ink px-2 py-1 font-mono text-[0.66rem] uppercase tracking-wider text-paper","children":"Solar payback"}]]}],["$","div",null,{"className":"flex flex-1 flex-col border-t-2 border-ink mt-3 pt-3","children":[["$","p",null,{"className":"flex flex-wrap items-center gap-x-2 font-mono text-[0.68rem] uppercase tracking-wider text-muted","children":[false,"$L30","$L31","$L32"]}],"$L33","$L34","$L35"]}]]}]}]}],"$L36"]}]]}]
+14:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BlogPosting\",\"headline\":\"Solar Panels in the Mountain West: Payback by State\",\"description\":\"Eight Mountain states compared: solar payback with September 2026 prices, why right-sizing matters in the sunny south, and what monthly credits cost Idaho.\",\"inLanguage\":\"en-US\",\"articleSection\":\"Solar payback\",\"wordCount\":1645,\"image\":[\"https://roofpayback.com/photos/reserve-solar-visitor-center-arizona-og.jpg\",\"https://roofpayback.com/photos/reserve-solar-visitor-center-arizona.webp\"],\"datePublished\":\"2026-11-04\",\"dateModified\":\"2026-12-02\",\"mainEntityOfPage\":\"https://roofpayback.com/guides/solar-panels-in-the-mountain-west/\",\"author\":{\"@type\":\"Organization\",\"name\":\"RoofPayback editorial\",\"url\":\"https://roofpayback.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"RoofPayback\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://roofpayback.com/logo-wordmark.png\"}}}"}}]
+15:["$","script","script-0",{"src":"/_next/static/chunks/0wgk3f4bn2k7c.js","async":true}]
+16:["$","$L37",null,{"children":["$","$1c",null,{"name":"Next.MetadataOutlet","children":"$@38"}]}]
+20:true
+39:I[9441,["$3","$c"],"AdSlot"]
+8:300
+24:["$","div",null,{"className":"max-w-[var(--measure)]","children":["$","$L39",null,{"slot":"article"}]}]
+3a:T183f,<h2 id="the-north-winter-and-how-credits-are-settled">The north: winter and how credits are settled</h2>
+<p>Boise and Billings have some of the widest seasonal swings in the country, with summer-to-winter output ratios of 2.8 and 2.3; Salt Lake City is at 2.1. Our model normally lets credits from summer offset bills for up to a year. If a utility instead settles each month and forfeits the excess, the summer surplus loses much of its value. Run that way, the example&#39;s payback grows from 15.4 to 17.4 years in Idaho and from 15.3 to 16.2 years in Montana, the two largest effects among the 10 states in our winter comparison. Utah, which that comparison leaves out, lands between the two, about a year and a half longer when run the same way. <a href="/guides/solar-panels-in-winter-by-state/">Solar panels in winter by state</a> has the full comparison.</p>
+<h2 id="how-exports-are-credited">How exports are credited</h2>
+<p>We checked each state&#39;s rule in the statute, the regulator or the main utility&#39;s published terms: statutes and regulators are listed at the end, and a utility named in a row is the source for that row. Where the rule credits exports below retail, the half or quarter column is our assumption, not the utility&#39;s rate.</p>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Data table"><table>
+<thead>
+<tr>
+<th>State</th>
+<th>What the official source says</th>
+<th>Case we use for the example home</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Colorado (Xcel Energy)</td>
+<td>Excess generation is banked; customers who elect Continuous Rollover Credits get a dollar credit at the prevailing total energy rate (base energy rate plus per-kWh riders) that never expires. The default option pays out the year-end bank at the average hourly incremental cost of energy</td>
+<td>Full credit if you elect rollover credits: 11.9 years</td>
+</tr>
+<tr>
+<td>Montana</td>
+<td>Excess kilowatt-hours are credited to the next bill, but credits still unused at the end of each 12-month period are surrendered to the utility without compensation</td>
+<td>Full credit, up to a year of your use: 15.3 years</td>
+</tr>
+<tr>
+<td>Wyoming</td>
+<td>Usage is netted over each billing period and excess kilowatt-hours are credited to the next month&#39;s bill; any unused credit at the start of each calendar year is sold to the utility at its avoided cost</td>
+<td>Full credit, up to a year of your use: 14.2 years</td>
+</tr>
+<tr>
+<td>New Mexico</td>
+<td>Each utility either credits monthly excess energy from small systems at its avoided-cost energy rate or carries it forward as kilowatt-hour credits</td>
+<td>Full credit (12.5 years) if your utility carries kilowatt-hours forward; otherwise only each month&#39;s excess earns less, so the result falls between full and half (15.7 years)</td>
+</tr>
+<tr>
+<td>Nevada (NV Energy)</td>
+<td>Usage and exports are netted monthly; only the excess left after that netting is credited below retail, at a share of the retail volumetric rate set by when the application was received</td>
+<td>Between full (15.5 years) and half (19.8 years)</td>
+</tr>
+<tr>
+<td>Arizona (large utilities; TEP as the example)</td>
+<td>Exports from newer rooftop systems are credited at a Resource Comparison Proxy (RCP) export rate approved by the Arizona Corporation Commission, not the retail rate</td>
+<td>Half, our assumption: 17.8 years; quarter (22.5 years) if your RCP rate is lower</td>
+</tr>
+<tr>
+<td>Idaho (Idaho Power)</td>
+<td>Net billing: all energy taken from the grid is charged at the retail rate and all exported energy is credited at a time-differentiated Export Credit Rate. Legacy systems keep net metering</td>
+<td>Half, our assumption: 20.7 years; quarter: 24.9 years</td>
+</tr>
+<tr>
+<td>Utah (Rocky Mountain Power)</td>
+<td>The net metering and transition programs are closed to new applicants; new customers take service under a net billing program instead</td>
+<td>Half, our assumption: 21.7 years; quarter: not within 25 years</td>
+</tr>
+</tbody></table></div>
+<p>Colorado&#39;s carry-forward also has a statutory base: Senate Bill 21-261, signed on June 21, 2021, &quot;allows a customer to carry forward monthly bill credits from distributed generation indefinitely,&quot; within a qualifying retail utility&#39;s territory, unless the customer chooses annual reimbursement or donates the excess to a low-income energy assistance program.</p>
+<p>Utah shows how much the rule matters: with the second-cheapest power in the region and net billing for new customers, it is the one state in the table where the example misses 25 years at quarter credit. The sources above describe one utility in several states, and others may set different terms, so ask yours what an exported kWh earns and when credits are settled. <a href="/guides/net-metering-vs-net-billing-payback/">Net metering vs. net billing</a> explains the arrangements.</p>
+<h2 id="price-trends">Price trends</h2>
+<p>Comparing 12-month averages ending September 2017 and September 2026 in EIA&#39;s utility data, residential prices rose about 3.6% a year in Colorado, 2.8% in Idaho and Montana, 2.7% in Arizona, 2.4% in Wyoming, 2.1% in Utah, 2% in New Mexico and 1.6% in Nevada, before inflation. Half the region sits below the 2.5% yearly increase our model assumes. <a href="/guides/solar-payback-if-electricity-prices-rise/">Solar payback if electricity prices rise</a> shows what a slower path does to payback.</p>
+<h2 id="before-you-take-the-numbers-home">Before you take the numbers home</h2>
+<ol>
+<li>Size from 12 months of bills, especially in the sunny south.</li>
+<li>Ask how exports are credited and whether credits are settled monthly or yearly.</li>
+<li>Compare quotes on price per watt; at today&#39;s prices each 50 cents per watt moves payback by roughly two years in Nevada and Utah. See <a href="/guides/is-solar-worth-it-where-electricity-is-cheap/">solar where electricity is cheap</a>.</li>
+<li>Run your numbers in the <a href="/solar-calculator/">solar calculator</a>, and see the <a href="/solar-panels/colorado/">Colorado</a>, <a href="/solar-panels/arizona/">Arizona</a> or <a href="/solar-panels/idaho/">Idaho</a> pages for local detail.</li>
+</ol>
+25:["$","div",null,{"className":"prose prose-cont","data-sortable":"","dangerouslySetInnerHTML":{"__html":"$3a"}}]
+26:["$","section",null,{"aria-labelledby":"limits-heading","className":"limits mt-10 max-w-[var(--measure)] border-l-4 border-cool bg-cool-soft p-5","children":[["$","h2",null,{"id":"limits-heading","className":"font-display text-xl font-bold [font-stretch:80%]","children":"What we don't know"}],["$","ul",null,{"className":"mt-3 list-disc space-y-1.5 pl-5 text-ink-2","children":[["$","li","Where a state's main utility credits exports below retail, the half and quarter cases are our assumptions, not the utility's published export rates; other utilities in the same state may set different terms.",{"children":"Where a state's main utility credits exports below retail, the half and quarter cases are our assumptions, not the utility's published export rates; other utilities in the same state may set different terms."}],["$","li","The monthly-settlement case forfeits every unused credit each month, the strictest version, so a real utility may land between the two results.",{"children":"The monthly-settlement case forfeits every unused credit each month, the strictest version, so a real utility may land between the two results."}]]}]]}]
+27:["$","div",null,{"className":"max-w-[var(--measure)] pb-8","children":["$","$L39",null,{"slot":"articleEnd"}]}]
+28:["$","div",null,{"data-print":"hide","className":"flex flex-wrap items-center gap-2 text-sm mt-10 max-w-[var(--measure)] border-t border-line pt-6","children":[["$","span",null,{"className":"text-muted","children":"Share:"}],[["$","a","X",{"className":"chip","href":"https://twitter.com/intent/tweet?text=Solar%20Panels%20in%20the%20Mountain%20West%3A%20Payback%20by%20State&url=https%3A%2F%2Froofpayback.com%2Fguides%2Fsolar-panels-in-the-mountain-west%2F","target":"_blank","rel":"noopener nofollow","children":"X"}],["$","a","Facebook",{"className":"chip","href":"https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Froofpayback.com%2Fguides%2Fsolar-panels-in-the-mountain-west%2F","target":"_blank","rel":"noopener nofollow","children":"Facebook"}],["$","a","LinkedIn",{"className":"chip","href":"https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Froofpayback.com%2Fguides%2Fsolar-panels-in-the-mountain-west%2F","target":"_blank","rel":"noopener nofollow","children":"LinkedIn"}],["$","a","Reddit",{"className":"chip","href":"https://www.reddit.com/submit?url=https%3A%2F%2Froofpayback.com%2Fguides%2Fsolar-panels-in-the-mountain-west%2F&title=Solar%20Panels%20in%20the%20Mountain%20West%3A%20Payback%20by%20State","target":"_blank","rel":"noopener nofollow","children":"Reddit"}],["$","a","Email",{"className":"chip","href":"mailto:?subject=Solar%20Panels%20in%20the%20Mountain%20West%3A%20Payback%20by%20State&body=https%3A%2F%2Froofpayback.com%2Fguides%2Fsolar-panels-in-the-mountain-west%2F","target":"_blank","rel":"noopener nofollow","children":"Email"}]]]}]
+29:["$","div",null,{"data-print":"hide","children":null}]
+2a:["$","aside",null,{"data-print":"hide","className":"mt-10 flex max-w-[var(--measure)] flex-col gap-4 bg-band p-6 text-band-ink sm:flex-row sm:items-center sm:justify-between","children":[["$","div",null,{"children":[["$","p",null,{"className":"font-display text-2xl font-extrabold text-band-ink [font-stretch:72%]","children":"Run your own numbers"}],["$","p",null,{"className":"mt-1 text-sm text-band-ink/75","children":"Your state, your roof, your bill — results in seconds."}]]}],["$","$Ld",null,{"href":"/solar-calculator/","className":"btn btn-signal shrink-0","children":"Open the calculator →"}]]}]
+2b:["$","section",null,{"className":"mt-12 max-w-[var(--measure)] border-t border-line pt-6","children":[["$","h2",null,{"className":"kicker","children":"Sources"}],["$","ol",null,{"className":"mt-3 space-y-2 text-sm","children":[["$","li","https://pvwatts.nlr.gov/",{"className":"flex gap-3","children":[["$","span",null,{"className":"tabular-nums text-muted","children":[1,"."]}],["$","a",null,{"className":"link","href":"https://pvwatts.nlr.gov/","rel":"noopener","target":"_blank","children":"PVWatts Calculator"}]]}],["$","li","https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",{"className":"flex gap-3","children":[["$","span",null,{"className":"tabular-nums text-muted","children":[2,"."]}],["$","a",null,{"className":"link","href":"https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a","rel":"noopener","target":"_blank","children":"EIA Electric Power Monthly, Table 5.6.A"}]]}],["$","li","https://www.eia.gov/electricity/data/eia861m/",{"className":"flex gap-3","children":[["$","span",null,{"className":"tabular-nums text-muted","children":[3,"."]}],["$","a",null,{"className":"link","href":"https://www.eia.gov/electricity/data/eia861m/","rel":"noopener","target":"_blank","children":"EIA Form EIA-861M: Monthly electric power industry report (sales, revenue and customers)"}]]}],["$","li","https://www2.census.gov/geo/pdfs/maps-data/maps/reference/us_regdiv.pdf",{"className":"flex gap-3","children":[["$","span",null,{"className":"tabular-nums text-muted","children":[4,"."]}],["$","a",null,{"className":"link","href":"https://www2.census.gov/geo/pdfs/maps-data/maps/reference/us_regdiv.pdf","rel":"noopener","target":"_blank","children":"U.S. Census Bureau: Census Regions and Divisions of the United States"}]]}],["$","li","https://leg.colorado.gov/bills/sb21-261",{"className":"flex gap-3","children":[["$","span",null,{"className":"tabular-nums text-muted","children":[5,"."]}],["$","a",null,{"className":"link","href":"https://leg.colorado.gov/bills/sb21-261","rel":"noopener","target":"_blank","children":"Colorado General Assembly: SB21-261, Public Utilities Commission Encourage Renewable Energy Generation"}]]}],["$","li","https://www.xcelenergy.com/staticfiles/xe-responsive/Working%20With%20Us/Renewable%20Developers/17-9178%20(02-24)%2024-01-502_CO-SolarBankElection-application%20final.pdf",{"className":"flex gap-3","children":[["$","span",null,{"className":"tabular-nums text-muted","children":[6,"."]}],["$","a",null,{"className":"link","href":"https://www.xcelenergy.com/staticfiles/xe-responsive/Working%20With%20Us/Renewable%20Developers/17-9178%20(02-24)%2024-01-502_CO-SolarBankElection-application%20final.pdf","rel":"noopener","target":"_blank","children":"Xcel Energy Colorado: Solar Bank Election Form"}]]}],["$","li","https://mca.legmt.gov/bills/mca/title_0690/chapter_0080/part_0060/section_0030/0690-0080-0060-0030.html",{"className":"flex gap-3","children":[["$","span",null,{"className":"tabular-nums text-muted","children":[7,"."]}],["$","a",null,{"className":"link","href":"https://mca.legmt.gov/bills/mca/title_0690/chapter_0080/part_0060/section_0030/0690-0080-0060-0030.html","rel":"noopener","target":"_blank","children":"Montana Code Annotated 2025, § 69-8-603 (Net metering calculation)"}]]}],["$","li","https://wyoleg.gov/statutes/compress/title37.pdf",{"className":"flex gap-3","children":[["$","span",null,{"className":"tabular-nums text-muted","children":[8,"."]}],["$","a",null,{"className":"link","href":"https://wyoleg.gov/statutes/compress/title37.pdf","rel":"noopener","target":"_blank","children":"Wyoming Statutes, Title 37, §§ 37-16-101 to 37-16-104 (Net metering)"}]]}],["$","li","https://www.srca.nm.gov/parts/title17/17.009.0570.html",{"className":"flex gap-3","children":[["$","span",null,{"className":"tabular-nums text-muted","children":[9,"."]}],["$","a",null,{"className":"link","href":"https://www.srca.nm.gov/parts/title17/17.009.0570.html","rel":"noopener","target":"_blank","children":"New Mexico Administrative Code, 17.9.570 NMAC (Governing Cogeneration and Small Power Production)"}]]}]]}]]}]
+2c:["$","div",null,{"data-print":"hide","children":["$","section",null,{"aria-label":"Newsletter","className":"card reveal mt-12 max-w-[var(--measure)]","children":[["$","p",null,{"className":"font-display text-xl font-semibold","children":"Get new articles by email"}],["$","p",null,{"className":"mt-1 text-sm text-ink-2","children":"New articles and the monthly electricity price update. Unsubscribe anytime."}],["$","form",null,{"action":"https://buttondown.com/api/emails/embed-subscribe/muniz","method":"post","target":"_blank","rel":"noopener noreferrer","className":"flex gap-2 mt-4 flex-col sm:flex-row","children":[["$","label",null,{"className":"sr-only","htmlFor":"nl-email","children":"Email address"}],["$","div",null,{"className":"input-wrap flex-1","children":["$","input",null,{"id":"nl-email","name":"email","type":"email","required":true,"autoComplete":"email","placeholder":"you@example.com"}]}],["$","button",null,{"type":"submit","className":"btn shrink-0 ","children":"Subscribe"}]]}],["$","p",null,{"className":"mt-2 text-xs text-muted","children":["See our ",["$","$Ld",null,{"className":"link","href":"/privacy/","children":"privacy policy"}],"."]}]]}]}]
+2d:["$","$L22",null,{"items":"$10:props:children:0:props:children:0:props:items","variant":"desktop","minutes":7}]
+30:["$","time",null,{"dateTime":"2026-10-22","children":"Oct 22, 2026"}]
+31:["$","span",null,{"aria-hidden":"true","children":"·"}]
+32:["$","span",null,{"children":[8," min"]}]
+33:["$","h3",null,{"className":"mt-2 font-display font-extrabold leading-[1.02] group-hover:text-brand text-[1.35rem] [font-stretch:78%]","children":"Solar Price per Watt by State: What Pays Back in 10 or 15 Years"}]
+34:["$","p",null,{"className":"mt-2 font-serif text-ink-2 line-clamp-3 text-[0.98rem]","children":"The most you can pay per watt for a 10- or 15-year solar payback in every state, Berkeley Lab's 2025 price benchmarks, and when waiting for cheaper panels pays."}]
+35:["$","span",null,{"className":"mt-auto pt-3 font-mono text-[0.7rem] uppercase tracking-wider text-ink group-hover:text-brand","children":"Read →"}]
+36:["$","li","solar-panels-in-the-midwest",{"children":["$","div",null,{"className":"reveal h-full","children":["$","$Ld",null,{"href":"/guides/solar-panels-in-the-midwest/","className":"group flex h-full flex-col no-underline ","children":[["$","div",null,{"className":"relative aspect-[16/9] overflow-hidden bg-surface-2","children":[["$","$21",null,{"name":"photo-solar-panels-in-the-midwest","share":"morph","default":"none","children":["$","img",null,{"src":"/photos/solar-panels-in-the-midwest-card.webp","srcSet":"/photos/solar-panels-in-the-midwest-card.webp 640w, /photos/solar-panels-in-the-midwest-sm.webp 768w, /photos/solar-panels-in-the-midwest-md.webp 1024w","sizes":"(min-width: 1024px) 360px, (min-width: 640px) 50vw, 100vw","alt":"","width":640,"height":360,"loading":"lazy","decoding":"async","className":"absolute inset-0 h-full w-full object-cover grayscale-[15%] transition duration-500 group-hover:scale-[1.03] group-hover:grayscale-0 motion-reduce:transition-none"}]}],["$","span",null,{"className":"absolute bottom-0 left-0 bg-ink px-2 py-1 font-mono text-[0.66rem] uppercase tracking-wider text-paper","children":"Solar payback"}]]}],["$","div",null,{"className":"flex flex-1 flex-col border-t-2 border-ink mt-3 pt-3","children":[["$","p",null,{"className":"flex flex-wrap items-center gap-x-2 font-mono text-[0.68rem] uppercase tracking-wider text-muted","children":[false,["$","time",null,{"dateTime":"2026-11-09","children":"Nov 9, 2026"}],["$","span",null,{"aria-hidden":"true","children":"·"}],["$","span",null,{"children":[8," min"]}]]}],["$","h3",null,{"className":"mt-2 font-display font-extrabold leading-[1.02] group-hover:text-brand text-[1.35rem] [font-stretch:78%]","children":"Is Solar Worth It in the Midwest? State-by-State Payback"}],["$","p",null,{"className":"mt-2 font-serif text-ink-2 line-clamp-3 text-[0.98rem]","children":"Twelve Midwest states compared with September 2026 EIA prices: solar payback, typical home use, slow price growth out west and how each state credits surplus solar."}],["$","span",null,{"className":"mt-auto pt-3 font-mono text-[0.7rem] uppercase tracking-wider text-ink group-hover:text-brand","children":"Read →"}]]}]]}]}]}]
+38:null
+8:C
+1f:0
+a:"$undefined"
+6:"$undefined"
+1e:"$undefined"
+17:"$undefined"
