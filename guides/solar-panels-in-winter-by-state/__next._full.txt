@@ -1,0 +1,711 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/05tv_c6ka80yb.js"
+3:"/_next/static/chunks/0wgk3f4bn2k7c.js"
+4:I[22016,["$2","$3"],""]
+5:I[2971,["$2"],"Header"]
+14:I[68027,["$2"],"default",1]
+:HL["/_next/static/chunks/298-5fur9q9m3.css","style"]
+:HL["/_next/static/media/7c42b85337e0c4bb-s.p.012bmydply3go.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/db545dba463279ae-s.p.1cp9-4nby68jc.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+e:X
+11:[["children",{"s":"__PAGE__","h":512,"d":{"r":"$L12","p":false,"v":null}}]]
+f:[["children",{"s":{"n":"slug","t":"d","k":"solar-panels-in-winter-by-state","s":["topic"]},"h":66048,"d":{"r":"$L10","p":false,"v":"$e"},"c":"$Q11"}]]
+c:[["children",{"s":"guides","h":131584,"d":{"r":"$Ld","p":false,"v":"$e"},"c":"$Qf"}]]
+0:{"P":null,"c":["","guides","solar-panels-in-winter-by-state",""],"q":"","i":false,"t":{"t":{"s":"","h":131600,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/298-5fur9q9m3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/05tv_c6ka80yb.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en-US","className":"Duw88a_variable HDK9OW_variable","children":[["$","head",null,{"children":[["$","meta",null,{"httpEquiv":"Content-Security-Policy","content":"base-uri 'self'; object-src 'none'; upgrade-insecure-requests"}],["$","meta",null,{"name":"referrer","content":"strict-origin-when-cross-origin"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}window.gtag=gtag;var gpc=navigator.globalPrivacyControl===true?'denied':'granted';gtag('consent','default',{ad_storage:'granted',ad_user_data:gpc,ad_personalization:gpc,analytics_storage:'granted'});gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',region:[\"AT\",\"BE\",\"BG\",\"HR\",\"CY\",\"CZ\",\"DK\",\"EE\",\"FI\",\"FR\",\"DE\",\"GR\",\"HU\",\"IE\",\"IT\",\"LV\",\"LT\",\"LU\",\"MT\",\"NL\",\"PL\",\"PT\",\"RO\",\"SK\",\"SI\",\"ES\",\"SE\",\"IS\",\"LI\",\"NO\",\"GB\",\"CH\"],wait_for_update:500});"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"window.__afterPaint=function(f,d){var done=0;function go(){if(done++)return;setTimeout(function(){'requestIdleCallback'in window?requestIdleCallback(f,{timeout:2500}):f()},d)}function painted(){try{if(performance.getEntriesByName('first-contentful-paint').length)return go();new PerformanceObserver(function(l,o){o.disconnect();go()}).observe({type:'paint',buffered:true})}catch(e){go()}}function start(){painted();setTimeout(go,4000)}document.readyState==='complete'?start():addEventListener('load',start)};"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"gtag('js',new Date());gtag('config','G-00QRGTQ5SQ');__afterPaint(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-00QRGTQ5SQ';document.head.appendChild(s)},300);"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"__afterPaint(function(){if(document.querySelector('[data-no-ads]'))return;var s=document.createElement('script');s.async=true;s.crossOrigin='anonymous';s.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1368227516860314';document.head.appendChild(s)},300);"}}]]}],["$","body",null,{"className":"min-h-screen flex flex-col","children":[["$","a",null,{"href":"#content","className":"sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:rounded-full focus:bg-surface focus:px-4 focus:py-2","children":"Skip to content"}],["$","div",null,{"data-print":"hide","className":"bg-ink text-paper","children":["$","div",null,{"className":"container-x flex min-h-11 items-center gap-3 text-sm","children":[["$","span",null,{"className":"shrink-0 bg-brand px-1.5 py-0.5 font-mono text-[0.72rem] font-semibold uppercase tracking-wider text-on-brand","children":"Latest guide"}],["$","$L4",null,{"href":"/guides/how-to-read-your-electric-bill/","className":"group flex min-h-11 min-w-0 items-center gap-2 font-semibold text-paper no-underline decoration-2 underline-offset-4 hover:underline","children":[["$","span",null,{"className":"truncate","children":"How to Read Your Electric Bill: Supply, Delivery, Fees"}],["$","span",null,{"aria-hidden":"true","className":"shrink-0 transition-transform group-hover:translate-x-0.5","children":"→"}]]}]]}]}],["$","$L5",null,{}],["$","main",null,{"id":"content","className":"container-x w-full flex-1 pt-6 pb-16 sm:pt-10","children":"$L6"}],"$L7","$L8","$L9","$La","$Lb"]}]]}]]}],"p":false,"v":null},"c":"$Qc"},"h":{"r":"$L13","p":false,"v":null}},"m":"$undefined","G":["$14",["$L15"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"6aeyN66Wdm2r7_SKY-LE8"}
+16:I[39756,["$2"],"default"]
+17:"$Sreact.view_transition"
+18:I[37457,["$2"],"default"]
+19:"/_next/static/chunks/0uen3wyos6ckb.js"
+1a:I[24061,["$2","$19"],"ArticleSearch"]
+21:I[52425,["$2"],"ConsentBanner"]
+22:I[19861,["$2"],"VersionCheck"]
+24:I[97367,["$2"],"OutletBoundary"]
+25:"$Sreact.suspense"
+27:"ViewportBoundary"
+28:I[97367,["$2"],"$27"]
+2a:"MetadataBoundary"
+2b:I[97367,["$2"],"$2a"]
+6:["$","$L16",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$17",null,{"enter":"page-in","exit":"page-out","default":"none","children":["$","$L18",null,{}]}],"templateStyles":[],"templateScripts":null,"notFound":[["$","div",null,{"className":"max-w-2xl","data-no-ads":"","children":[["$","h1",null,{"className":"h-page","children":"We couldn't find that page"}],["$","p",null,{"className":"mt-3 text-muted","children":"The link may be old or mistyped. Search the articles, or pick a tool or section below."}],["$","div",null,{"className":"mt-6","children":["$","$L1a",null,{"id":"notfound-search","items":[{"slug":"how-to-read-your-electric-bill","title":"How to Read Your Electric Bill: Supply, Delivery, Fees","description":"Supply, delivery, fixed charges and riders, with line names from real utility tariffs. U.S. average over 12 months: $160 a month on 885 kWh.","category":"Electricity prices","date":"Nov 29, 2026"},{"slug":"fixed-charges-on-your-electric-bill","title":"Fixed Charges on Your Electric Bill: Why Using Less Saves Less","description":"Real 2026 fixed charges from California, Georgia Power and FPL, what each adds to the price of a kWh, and how a fixed charge stretches solar payback.","category":"Electricity prices","date":"Nov 28, 2026"},{"slug":"are-solar-panels-worth-it-2026","title":"Are Solar Panels Worth It in 2026? A State-by-State Answer","description":"No federal credit, lower export credits in some states: where solar still pays back in under 10 years, where it takes 16 or more, and what help is left.","category":"Solar payback","date":"Nov 26, 2026"},{"slug":"electricity-prices-2026-09","title":"Electricity Prices in September 2026: Winners and Losers","description":"U.S. home electricity averaged 18.17¢/kWh in September 2026, up just 0.7%, the smallest gain in a year. The 12-month view and every big state mover.","category":"Electricity prices","date":"Nov 25, 2026"},{"slug":"how-electricity-prices-changed-in-ten-years","title":"How Electricity Prices Changed in Ten Years, by State","description":"Residential electricity rose 41% nationally from 2016 to 2026 (12.9¢ to 18.2¢/kWh). See where prices doubled and where they barely moved.","category":"Electricity prices","date":"Nov 24, 2026"},{"slug":"which-states-use-the-most-electricity-per-home","title":"Which States Use the Most Electricity per Home?","description":"Louisiana homes average 1,231 kWh a month versus 507 in California. See usage, bills and prices for the highest and lowest states, and why use isn't cost.","category":"Electricity prices","date":"Nov 23, 2026"},{"slug":"solar-quote-checklist","title":"Solar Quote Checklist: What to Verify Before You Sign","description":"Three numbers to check on any solar quote, a worked example that exposes an optimistic payback, and the contract terms to confirm before you sign.","category":"Solar payback","date":"Nov 17, 2026"},{"slug":"how-much-electricity-does-a-solar-panel-produce","title":"How Much Electricity Does a Solar Panel Make Monthly?","description":"Month-by-month output per kW of solar panels for all 50 states and D.C., from PVWatts, plus how to scale it to one panel or a whole system.","category":"Solar payback","date":"Nov 16, 2026"},{"slug":"is-solar-worth-it-in-new-york","title":"Is Solar Worth It in New York? The Payback Math","description":"New York's 25% state solar credit (up to $5,000) cuts our example payback from 9.1 to 7.4 years with full export credit. The math for typical and upstate homes.","category":"Solar payback","date":"Nov 15, 2026"},{"slug":"is-solar-worth-it-where-electricity-is-cheap","title":"Is Solar Worth It Where Electricity Is Cheap?","description":"In the six states under 14¢ per kWh, solar takes 15 to 18 years at $3.50 a watt. See the price per watt that gets it to 12 years, and what daytime use adds.","category":"Solar payback","date":"Nov 14, 2026"},{"slug":"solar-in-alaska-and-hawaii-compared","title":"Solar in Alaska vs. Hawaii: Which Pays Back Faster?","description":"Hawaii still wins, but new systems no longer get retail credit. Payback with Hawaiian Electric's export rates, real household use and Alaska's range.","category":"Solar payback","date":"Nov 13, 2026"},{"slug":"solar-panels-in-the-south-central-states","title":"Solar Panels in the South Central States: TX, OK, AR, LA","description":"Texas, Oklahoma, Arkansas and Louisiana compared with September 2026 prices, and how a smaller system recovers payback when exports earn avoided cost.","category":"Solar payback","date":"Nov 12, 2026"},{"slug":"solar-panels-on-the-pacific-coast","title":"Solar Panels on the Pacific Coast: Three States Compared","description":"California, Oregon and Washington compared with each state's real household use, September 2026 prices and the crediting rules new solar customers face.","category":"Solar payback","date":"Nov 11, 2026"},{"slug":"solar-panels-in-the-mid-atlantic","title":"Solar Panels in the Mid-Atlantic: Payback by State","description":"New York, New Jersey, Pennsylvania, Delaware, Maryland and D.C. compared: solar payback, typical home use and nine-year price trends, with September 2026 data.","category":"Solar payback","date":"Nov 10, 2026"},{"slug":"solar-panels-in-the-midwest","title":"Is Solar Worth It in the Midwest? State-by-State Payback","description":"Twelve Midwest states compared with September 2026 EIA prices: solar payback, typical home use, slow price growth out west and how each state credits surplus solar.","category":"Solar payback","date":"Nov 9, 2026"},{"slug":"solar-panels-in-the-southeast","title":"Solar Payback in the Southeast: Sun Meets Cheap Power","description":"Ten Southeastern states compared with September 2026 prices: solar payback, large typical homes, the Carolinas price split and how each state credits exports.","category":"Solar payback","date":"Nov 8, 2026"},{"slug":"why-is-electricity-expensive-in-hawaii","title":"Why Is Electricity So Expensive in Hawaii? EIA Data","description":"Hawaii homes paid 48.31¢ per kWh in September 2026, 2.7 times the U.S. average. Ten years of EIA data show when the gap widened and what it costs.","category":"Electricity prices","date":"Nov 7, 2026"},{"slug":"electricity-choice-states-explained","title":"Can You Choose Your Electricity Supplier? 13 States and D.C.","description":"Some states let you pick your electricity supplier. Learn how retail choice works and how to compare a supplier's price per kWh with the EIA state average.","category":"Electricity prices","date":"Nov 6, 2026"},{"slug":"solar-panels-in-the-mountain-west","title":"Solar Panels in the Mountain West: Payback by State","description":"Eight Mountain states compared: solar payback with September 2026 prices, why right-sizing matters in the sunny south, and what monthly credits cost Idaho.","category":"Solar payback","date":"Nov 4, 2026"},{"slug":"solar-panels-in-new-england","title":"Solar Panels in New England: Prices, Sun and Payback","description":"The six New England states compared: payback, typical home use, price trends and how each state credits solar exports (September 2026 data).","category":"Solar payback","date":"Nov 3, 2026"},{"slug":"is-solar-worth-it-in-texas","title":"Is Solar Worth It in Texas? Buyback Rates and Payback","description":"Texas has no statewide net metering, so your plan's buyback rate decides payback. See payback at buyback rates from 0 to 15.91¢ and in eight cities.","category":"Solar payback","date":"Nov 2, 2026"},{"slug":"is-solar-worth-it-in-california","title":"Is Solar Worth It in California in 2026?","description":"Under California's Net Billing Tariff, our example home pays back in about 12 years, not 7. See the math, the right size for a typical home and what to ask.","category":"Solar payback","date":"Nov 1, 2026"},{"slug":"cloudy-states-solar-worth-it","title":"Is Solar Worth It in Cloudy States? What the Numbers Show","description":"What a solar kWh costs over 25 years in the eight lowest-sunshine states, compared with the grid price there, and how export credit changes the payback.","category":"Planning a system","date":"Oct 31, 2026"},{"slug":"solar-and-electric-car-charging","title":"Solar Panels for an Electric Car: How Much Bigger?","description":"How many kWh an EV adds, how much bigger the solar system gets, and why charging at night or at midday changes payback when exports earn less than retail.","category":"Solar payback","date":"Oct 30, 2026"},{"slug":"solar-panel-degradation-payback","title":"Solar Panel Degradation: 0.5% vs 0.8% Over 25 Years","description":"How much output panels lose over 25 years, where the 0.5% a year figure comes from, and what a faster rate does to payback and savings in five states.","category":"Planning a system","date":"Oct 28, 2026"},{"slug":"solar-payback-if-electricity-prices-rise","title":"Solar Payback If Electricity Prices Keep Rising","description":"How flat, 2.5% and 4% yearly price growth change solar payback, and what each state's own price trend since 2016 would mean if it continued.","category":"Solar payback","date":"Oct 27, 2026"},{"slug":"solar-daytime-electricity-use","title":"Daytime Power Use and Solar Payback: 30%, 40%, 60%","description":"How using more power while the sun is up changes solar payback under full, half and quarter export credit, with results for Maine, Arizona and Louisiana.","category":"Planning a system","date":"Oct 25, 2026"},{"slug":"solar-loan-vs-cash","title":"Solar Loan vs. Cash: How Financing Changes Payback","description":"Loan-financed solar cost $4.50 a watt against $3.00 for cash in 2025. See monthly payments, total interest and 25-year results in three states.","category":"Solar payback","date":"Oct 23, 2026"},{"slug":"solar-panel-cost-by-state","title":"Solar Price per Watt by State: What Pays Back in 10 or 15 Years","description":"The most you can pay per watt for a 10- or 15-year solar payback in every state, Berkeley Lab's 2025 price benchmarks, and when waiting for cheaper panels pays.","category":"Solar payback","date":"Oct 22, 2026"},{"slug":"how-to-lower-your-electric-bill","title":"How to Lower Your Electric Bill: Find the Cause, Then Cut","description":"Diagnose a high electric bill with EIA monthly data, then see what a saved kWh and a heat pump water heater are worth in every state at September 2026 prices.","category":"Electricity prices","date":"Oct 21, 2026"},{"slug":"oversized-solar-system-annual-true-up","title":"Can a Solar System Be Too Big? Annual True-Up Explained","description":"Past a year of your use, extra panels make kWh nobody pays for. See uncredited kWh and payback by size in three states, and what real true-up rules do.","category":"Planning a system","date":"Oct 20, 2026"},{"slug":"time-of-use-electricity-rates-explained","title":"Time-of-Use Electricity Rates Explained for Homeowners","description":"How time-of-use rates work, with real 2026 peak hours and prices from PG&E and Georgia Power, and what moving EV charging out of the peak can save.","category":"Electricity prices","date":"Oct 19, 2026"},{"slug":"solar-panel-roof-pitch","title":"Does Roof Pitch Matter for Solar? 20° vs. 30° Compared","description":"A 30° south roof makes 0.5% to 4.7% more than a 20° one in 50 states, and Hawaii loses. State-by-state table, x/12 pitch conversion and payback effect.","category":"Planning a system","date":"Oct 18, 2026"},{"slug":"solar-payback-period-explained","title":"Solar Payback Period Explained: The Math, Step by Step","description":"How solar payback is calculated, worked year by year for one home, why the simple formula overstates it, and what payback leaves out: return and gain.","category":"Solar payback","date":"Oct 16, 2026"},{"slug":"electricity-prices-by-region","title":"Electricity Prices by U.S. Region: September 2026 Compared","description":"Home, business and industrial electricity prices for the ten EIA regions in September 2026, which states each region holds, and how they moved in 10 years.","category":"Electricity prices","date":"Oct 14, 2026"},{"slug":"cheapest-and-most-expensive-states-for-electricity","title":"Cheapest and Most Expensive States for Electricity","description":"All 51 states ranked by 12 months of EIA home electricity prices, not one month: North Dakota is cheapest at 12.38¢/kWh and Hawaii priciest at 45.05¢.","category":"Electricity prices","date":"Oct 13, 2026"},{"slug":"average-electric-bill-by-state","title":"Average Electric Bill by State: Real Bills vs. 900 kWh","description":"U.S. homes paid $160 a month on average in the year to September 2026. See each state's real average bill and use (EIA), and what 900 kWh costs at local rates.","category":"Electricity prices","date":"Oct 12, 2026"},{"slug":"best-states-for-solar-payback","title":"Best States for Solar Payback: All 50 States and D.C. Ranked","description":"Solar payback for one example home in every state and D.C., September 2026 prices: price explains the ranking, sunshine barely does. Full table inside.","category":"Solar payback","date":"Oct 12, 2026"},{"slug":"east-west-facing-solar-panels","title":"East- or West-Facing Roof: Is Solar Still Worth It?","description":"East- or west-facing panels make about 14.5% to 14.8% less than south-facing ones. See the payback cost in five states and why weak export credit softens it.","category":"Planning a system","date":"Oct 12, 2026"},{"slug":"home-ev-charging-cost-by-state","title":"Home EV Charging Cost by State: What It Costs in 2026","description":"What home EV charging costs in every state per year and per mile at September 2026 EIA prices, and how it compares with gasoline at $4.36 a gallon.","category":"Electricity prices","date":"Oct 12, 2026"},{"slug":"solar-panels-in-winter-by-state","title":"Solar Panels in Winter: Output by State vs. Summer","description":"Winter vs. summer solar output per kW for all 50 states and D.C., and what monthly instead of yearly credit settlement costs in 10 states.","category":"Planning a system","date":"Oct 12, 2026"},{"slug":"what-is-a-kilowatt-hour","title":"What Is a Kilowatt-Hour and How Much Does One Cost?","description":"A kilowatt-hour (kWh) is how utilities measure the electricity you use. What it means, how many a typical home uses and what common amounts cost in 2026.","category":"Electricity prices","date":"Oct 12, 2026"},{"slug":"why-electricity-prices-differ-by-state","title":"Why Electricity Prices Differ So Much by State","description":"Home electricity ran from 13.25¢ to 48.31¢ per kWh across states in September 2026. What drives the gap, and why the state ranking barely moved in ten years.","category":"Electricity prices","date":"Oct 12, 2026"},{"slug":"residential-vs-business-electricity-prices","title":"Why Homes Pay More for Electricity Than Businesses","description":"Homes paid 18.17¢/kWh in September 2026, against 14.27¢ for businesses and 9.52¢ for industry. All 51 states ranked by how much more homes pay.","category":"Electricity prices","date":"Oct 12, 2026"},{"slug":"how-many-solar-panels-do-i-need","title":"How Many Solar Panels Do I Need? Sizing from Your Electric Bill","description":"Size solar from your yearly kWh and local sun, see what a typical home needs in eight states, and how home size and export credit change payback.","category":"Planning a system","date":"Oct 11, 2026"},{"slug":"net-metering-vs-net-billing-payback","title":"Net Metering vs. Net Billing: How Export Credits Change Payback","description":"Payback at full, half, quarter and zero export credit in 13 states, the export rate each needs for a 15-year payback, and the rules new customers get.","category":"Solar payback","date":"Oct 11, 2026"}]}]}],"$L1b","$L1c","$L1d"]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]
+7:["$","footer",null,{"className":"mt-auto bg-band text-band-ink","children":["$","div",null,{"className":"container-x pb-8 pt-14","children":[["$","div",null,{"className":"grid gap-10 border-b border-band-ink/20 pb-10 md:grid-cols-[1.5fr_repeat(3,1fr)]","children":[["$","div",null,{"className":"max-w-sm","children":[["$","$L4",null,{"href":"/","className":"flex items-center gap-3 no-underline","children":[["$","span",null,{"className":"outline outline-1 outline-band-ink/40","children":["$","svg",null,{"width":34,"height":34,"viewBox":"0 0 32 32","aria-hidden":"true","focusable":"false","children":[["$","rect",null,{"width":"32","height":"32","fill":"var(--ink)"}],["$","circle",null,{"cx":"25.2","cy":"6.8","r":"2","fill":"var(--brand)"}],["$","path",null,{"d":"M4.5 15.5L16 6l11.5 9.5","fill":"none","stroke":"var(--paper)","strokeWidth":"2.6","strokeLinecap":"square"}],["$","path",null,{"d":"M8.5 25.5a7.5 7.5 0 0 1 15 0","fill":"none","stroke":"var(--paper)","strokeWidth":"2"}],["$","path",null,{"d":"M10.7 20.2l1.2.9M16 18v1.5M21.3 20.2l-1.2.9","stroke":"var(--paper)","strokeWidth":"1.4"}],["$","path",null,{"d":"M16 25.5l4.6-4.9","stroke":"var(--brand)","strokeWidth":"2.4","strokeLinecap":"square"}],["$","circle",null,{"cx":"16","cy":"25.5","r":"2.1","fill":"var(--brand)"}],["$","path",null,{"d":"M6 28.2h20","stroke":"var(--paper)","strokeWidth":"1.4"}]]}]}],["$","span",null,{"className":"on-band","children":["$","span",null,{"className":"font-display text-[2rem] font-extrabold leading-none !text-band-ink [font-stretch:68%]","children":["Roof",["$","span",null,{"className":"text-brand","children":"Payback"}]]}]}]]}],["$","p",null,{"className":"mt-4 font-serif text-band-ink/80","children":"Independent numbers on what U.S. homes pay for power and when rooftop solar pays back. No sign-up, no lead capture, no installer calling you."}],["$","div",null,{"className":"mt-6 [&_.text-muted]:text-band-ink/60 [&_.eyebrow]:text-band-ink/60 [&_.input-wrap]:border-band-ink/40 [&_.input-wrap]:bg-transparent [&_input]:text-band-ink [&_.link]:text-band-ink","children":["$","section",null,{"aria-label":"Newsletter","className":" ","children":[["$","p",null,{"className":"eyebrow mb-3","children":"Newsletter"}],false,["$","form",null,{"action":"https://buttondown.com/api/emails/embed-subscribe/muniz","method":"post","target":"_blank","rel":"noopener noreferrer","className":"flex gap-2 flex-col","children":[["$","label",null,{"className":"sr-only","htmlFor":"nl-email-f","children":"Email address"}],["$","div",null,{"className":"input-wrap flex-1","children":["$","input",null,{"id":"nl-email-f","name":"email","type":"email","required":true,"autoComplete":"email","placeholder":"you@example.com"}]}],["$","button",null,{"type":"submit","className":"btn shrink-0 btn-signal","children":"Subscribe"}]]}],["$","p",null,{"className":"mt-2 text-xs text-muted","children":["See our ",["$","$L4",null,{"className":"link","href":"/privacy/","children":"privacy policy"}],"."]}]]}]}]]}],[["$","nav","Tools",{"aria-label":"Tools","children":[["$","p",null,{"className":"mb-3 font-mono text-[0.7rem] uppercase tracking-wider text-brand on-band","children":"Tools"}],["$","ul",null,{"className":"space-y-2 text-sm","children":[[["$","li","/calculators/",{"children":["$","$L4",null,{"href":"/calculators/","className":"text-band-ink/85 no-underline hover:text-brand","children":"All calculators"}]}],["$","li","/solar-calculator/",{"children":["$","$L4",null,{"href":"/solar-calculator/","className":"text-band-ink/85 no-underline hover:text-brand","children":"Payback calculator"}]}],["$","li","/electricity-cost-calculator/",{"children":["$","$L4",null,{"href":"/electricity-cost-calculator/","className":"text-band-ink/85 no-underline hover:text-brand","children":"Electricity cost calculator"}]}],["$","li","/battery-payback-calculator/",{"children":["$","$L4",null,{"href":"/battery-payback-calculator/","className":"text-band-ink/85 no-underline hover:text-brand","children":"Battery payback calculator"}]}],["$","li","/solar-panels/",{"children":["$","$L4",null,{"href":"/solar-panels/","className":"text-band-ink/85 no-underline hover:text-brand","children":"Solar by state"}]}],["$","li","/electricity-prices/",{"children":["$","$L4",null,{"href":"/electricity-prices/","className":"text-band-ink/85 no-underline hover:text-brand","children":"Electricity prices"}]}]],false]}]]}],"$L1e","$L1f"]]}],"$L20"]}]}]
+8:["$","$L21",null,{}]
+9:["$","$L22",null,{}]
+a:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://roofpayback.com/#org\",\"name\":\"RoofPayback\",\"url\":\"https://roofpayback.com/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://roofpayback.com/apple-icon.png\",\"width\":180,\"height\":180},\"founder\":{\"@type\":\"Person\",\"name\":\"Eric Muñiz Genebriera\",\"url\":\"https://roofpayback.com/about/\"},\"description\":\"Solar panel payback calculator with real data for your state\",\"email\":\"ericmunizgeneb@gmail.com\",\"knowsAbout\":[\"Residential electricity prices\",\"Rooftop solar payback\",\"Net metering\"]}"}}]
+b:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"publisher\":{\"@id\":\"https://roofpayback.com/#org\"},\"name\":\"RoofPayback\",\"url\":\"https://roofpayback.com/\",\"inLanguage\":\"en-US\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://roofpayback.com/guides/?q={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}"}}]
+d:["$","$1","c",{"children":[null,["$","$L16",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L18",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+10:["$","$1","c",{"children":[null,["$","$L16",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L18",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+12:["$","$1","c",{"children":["$L23",[["$","script","script-0",{"src":"/_next/static/chunks/0wgk3f4bn2k7c.js","async":true,"nonce":"$undefined"}]],["$","$L24",null,{"children":["$","$25",null,{"name":"Next.MetadataOutlet","children":"$@26"}]}]]}]
+13:["$","$1","h",{"children":[null,["$","$L28",null,{"children":"$L29"}],["$","$L2b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$25",null,{"name":"Next.Metadata","children":"$L2c"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+15:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/298-5fur9q9m3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+2d:"CookieSettingsButton"
+2e:I[52425,["$2"],"$2d"]
+e:C
+1b:["$","div",null,{"className":"mt-8 grid gap-6 sm:grid-cols-2","children":[["$","nav",null,{"aria-label":"Calculators","children":[["$","h2",null,{"className":"eyebrow","children":"Calculators"}],["$","ul",null,{"className":"mt-2 space-y-1","children":[["$","li","/solar-calculator/",{"children":["$","$L4",null,{"className":"link inline-block py-1.5","href":"/solar-calculator/","children":"Solar payback calculator"}]}],["$","li","/electricity-cost-calculator/",{"children":["$","$L4",null,{"className":"link inline-block py-1.5","href":"/electricity-cost-calculator/","children":"Electricity cost calculator"}]}],["$","li","/battery-payback-calculator/",{"children":["$","$L4",null,{"className":"link inline-block py-1.5","href":"/battery-payback-calculator/","children":"Home battery payback calculator"}]}],["$","li","/calculators/",{"children":["$","$L4",null,{"className":"link inline-block py-1.5","href":"/calculators/","children":"All calculators"}]}]]}]]}],["$","nav",null,{"aria-label":"Browse","children":[["$","h2",null,{"className":"eyebrow","children":"Browse"}],["$","ul",null,{"className":"mt-2 space-y-1","children":[["$","li","/solar-panels/",{"children":["$","$L4",null,{"className":"link inline-block py-1.5","href":"/solar-panels/","children":"Solar production and payback by state"}]}],["$","li","/electricity-prices/",{"children":["$","$L4",null,{"className":"link inline-block py-1.5","href":"/electricity-prices/","children":"Electricity prices by state"}]}],["$","li","/guides/",{"children":["$","$L4",null,{"className":"link inline-block py-1.5","href":"/guides/","children":"All guides"}]}],["$","li","/glossary/",{"children":["$","$L4",null,{"className":"link inline-block py-1.5","href":"/glossary/","children":"Glossary"}]}]]}]]}]]}]
+1c:["$","div",null,{"className":"mt-6","children":["$","nav",null,{"aria-label":"Guides by topic","children":[["$","h2",null,{"className":"eyebrow","children":"Guides by topic"}],["$","ul",null,{"className":"mt-2 space-y-1","children":[["$","li","/guides/topic/electricity-prices/",{"children":["$","$L4",null,{"className":"link inline-block py-1.5","href":"/guides/topic/electricity-prices/","children":"Electricity prices"}]}],["$","li","/guides/topic/solar-payback/",{"children":["$","$L4",null,{"className":"link inline-block py-1.5","href":"/guides/topic/solar-payback/","children":"Solar payback"}]}],["$","li","/guides/topic/planning/",{"children":["$","$L4",null,{"className":"link inline-block py-1.5","href":"/guides/topic/planning/","children":"Planning a system"}]}]]}]]}]}]
+1d:["$","p",null,{"className":"mt-6 text-sm text-muted","children":["Sunniest states: ",[["$","span","new-mexico",{"children":[false,["$","$L4",null,{"className":"link","href":"/solar-panels/new-mexico/","children":"New Mexico"}]]}],["$","span","arizona",{"children":[", ",["$","$L4",null,{"className":"link","href":"/solar-panels/arizona/","children":"Arizona"}]]}],["$","span","nevada",{"children":[", ",["$","$L4",null,{"className":"link","href":"/solar-panels/nevada/","children":"Nevada"}]]}],["$","span","california",{"children":[", ",["$","$L4",null,{"className":"link","href":"/solar-panels/california/","children":"California"}]]}],["$","span","hawaii",{"children":[", ",["$","$L4",null,{"className":"link","href":"/solar-panels/hawaii/","children":"Hawaii"}]]}],["$","span","colorado",{"children":[", ",["$","$L4",null,{"className":"link","href":"/solar-panels/colorado/","children":"Colorado"}]]}]],"."]}]
+1e:["$","nav","Read",{"aria-label":"Read","children":[["$","p",null,{"className":"mb-3 font-mono text-[0.7rem] uppercase tracking-wider text-brand on-band","children":"Read"}],["$","ul",null,{"className":"space-y-2 text-sm","children":[[["$","li","/guides/",{"children":["$","$L4",null,{"href":"/guides/","className":"text-band-ink/85 no-underline hover:text-brand","children":"All articles"}]}],["$","li","/feed.xml",{"children":["$","a",null,{"href":"/feed.xml","className":"text-band-ink/85 no-underline hover:text-brand","children":"RSS feed"}]}],["$","li","/statistics/",{"children":["$","$L4",null,{"href":"/statistics/","className":"text-band-ink/85 no-underline hover:text-brand","children":"Statistics (free data)"}]}],["$","li","/methodology/",{"children":["$","$L4",null,{"href":"/methodology/","className":"text-band-ink/85 no-underline hover:text-brand","children":"Methodology"}]}],["$","li","/sources/",{"children":["$","$L4",null,{"href":"/sources/","className":"text-band-ink/85 no-underline hover:text-brand","children":"Sources we cite"}]}],["$","li","/glossary/",{"children":["$","$L4",null,{"href":"/glossary/","className":"text-band-ink/85 no-underline hover:text-brand","children":"Glossary"}]}],["$","li","/editorial-policy/",{"children":["$","$L4",null,{"href":"/editorial-policy/","className":"text-band-ink/85 no-underline hover:text-brand","children":"Editorial policy"}]}],["$","li","/changelog/",{"children":["$","$L4",null,{"href":"/changelog/","className":"text-band-ink/85 no-underline hover:text-brand","children":"Changelog"}]}],["$","li","/about/",{"children":["$","$L4",null,{"href":"/about/","className":"text-band-ink/85 no-underline hover:text-brand","children":"About RoofPayback"}]}]],false]}]]}]
+1f:["$","nav","Legal",{"aria-label":"Legal","children":[["$","p",null,{"className":"mb-3 font-mono text-[0.7rem] uppercase tracking-wider text-brand on-band","children":"Legal"}],["$","ul",null,{"className":"space-y-2 text-sm","children":[[["$","li","/privacy/",{"children":["$","$L4",null,{"href":"/privacy/","className":"text-band-ink/85 no-underline hover:text-brand","children":"Privacy policy"}]}],["$","li","/cookies/",{"children":["$","$L4",null,{"href":"/cookies/","className":"text-band-ink/85 no-underline hover:text-brand","children":"Cookie policy"}]}],["$","li","/terms/",{"children":["$","$L4",null,{"href":"/terms/","className":"text-band-ink/85 no-underline hover:text-brand","children":"Terms of use"}]}],["$","li","/legal-notice/",{"children":["$","$L4",null,{"href":"/legal-notice/","className":"text-band-ink/85 no-underline hover:text-brand","children":"Legal notice"}]}],["$","li","/advertising-disclosure/",{"children":["$","$L4",null,{"href":"/advertising-disclosure/","className":"text-band-ink/85 no-underline hover:text-brand","children":"How we make money"}]}],["$","li","/contact/",{"children":["$","$L4",null,{"href":"/contact/","className":"text-band-ink/85 no-underline hover:text-brand","children":"Contact"}]}]],["$","li",null,{"className":"text-band-ink/85","children":["$","$L2e",null,{}]}]]}]]}]
+20:["$","div",null,{"className":"flex flex-col gap-2 pt-6 font-mono text-[0.7rem] uppercase tracking-wider text-band-ink/60 md:flex-row md:justify-between","children":[["$","span",null,{"children":["© ",2026," ","RoofPayback"," · Ads are labeled and never change the math"]}],["$","span",null,{"children":["Data: ","NLR PVWatts v8"," · U.S. EIA ","September 2026"," · Estimates, not advice"]}]]}]
+23:["$","article",null,{"id":"top","children":[["$","div",null,{"className":"read-progress","aria-hidden":"true"}],[["$","nav",null,{"aria-label":"Breadcrumb","className":"mb-5 text-sm text-muted","children":["$","ol",null,{"className":"flex flex-wrap items-center gap-x-1.5 gap-y-1","children":[["$","li","/",{"className":"flex items-center gap-1.5 ","children":[false,["$","$L4",null,{"href":"/","className":"py-1 no-underline hover:text-ink","children":"Home"}]]}],["$","li","/guides/",{"className":"flex items-center gap-1.5 ","children":[["$","svg",null,{"width":"6","height":"10","viewBox":"0 0 6 10","aria-hidden":"true","className":"opacity-50","children":["$","path",null,{"d":"M1 1l4 4-4 4","fill":"none","stroke":"currentColor","strokeWidth":"1.4"}]}],["$","$L4",null,{"href":"/guides/","className":"py-1 no-underline hover:text-ink","children":"Guides"}]]}],["$","li","/guides/topic/planning/",{"className":"flex items-center gap-1.5 ","children":[["$","svg",null,{"width":"6","height":"10","viewBox":"0 0 6 10","aria-hidden":"true","className":"opacity-50","children":["$","path",null,{"d":"M1 1l4 4-4 4","fill":"none","stroke":"currentColor","strokeWidth":"1.4"}]}],["$","$L4",null,{"href":"/guides/topic/planning/","className":"py-1 no-underline hover:text-ink","children":"Planning a system"}]]}],["$","li","/guides/solar-panels-in-winter-by-state/",{"className":"flex items-center gap-1.5 max-sm:hidden","children":[["$","svg",null,{"width":"6","height":"10","viewBox":"0 0 6 10","aria-hidden":"true","className":"opacity-50","children":["$","path",null,{"d":"M1 1l4 4-4 4","fill":"none","stroke":"currentColor","strokeWidth":"1.4"}]}],["$","span",null,{"aria-current":"page","className":"text-ink-2","children":"Solar Panels in Winter: Output by State vs. Summer"}]]}]]}]}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://roofpayback.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Guides\",\"item\":\"https://roofpayback.com/guides/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Planning a system\",\"item\":\"https://roofpayback.com/guides/topic/planning/\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Solar Panels in Winter: Output by State vs. Summer\",\"item\":\"https://roofpayback.com/guides/solar-panels-in-winter-by-state/\"}]}"}}]],false,["$","header",null,{"className":"max-w-4xl","children":[["$","p",null,{"className":"kicker","children":["$","$L4",null,{"className":"no-underline hover:text-brand","href":"/guides/topic/planning/","children":"Planning a system"}]}],["$","h1",null,{"className":"h-page mt-4","children":"Solar Panels in Winter: Output by State vs. Summer"}],["$","p",null,{"className":"lede mt-5","children":"Winter vs. summer solar output per kW for all 50 states and D.C., and what monthly instead of yearly credit settlement costs in 10 states."}],["$","p",null,{"className":"mt-6 flex flex-wrap items-center gap-x-3 gap-y-1 border-y-2 border-ink py-2.5 font-mono text-[0.7rem] uppercase tracking-wider text-ink-2","children":[["$","span",null,{"children":["Published ",["$","time",null,{"dateTime":"2026-10-12","children":"October 12, 2026"}]]}],[["$","span",null,{"aria-hidden":"true","children":"·"}],["$","span",null,{"children":["Updated ",["$","time",null,{"dateTime":"2026-12-02","children":"December 2, 2026"}]]}]],["$","span",null,{"aria-hidden":"true","children":"·"}],["$","$L4",null,{"href":"/methodology/","className":"no-underline hover:text-brand","children":["Prices: EIA ","September 2026"]}],["$","span",null,{"aria-hidden":"true","children":"·"}],["$","span",null,{"children":[10," min read"]}],[["$","span",null,{"aria-hidden":"true","children":"·"}],["$","span",null,{"children":"RoofPayback editorial"}]],[["$","span",null,{"aria-hidden":"true","children":"·"}],["$","$L4",null,{"href":"/editorial-policy/","className":"no-underline hover:text-brand","children":"Figures checked against EIA and PVWatts data"}]]]}],["$","p",null,{"className":"flex flex-wrap items-center gap-2 font-mono text-[0.7rem] uppercase tracking-wider text-ink-2 mt-3","children":[["$","svg",null,{"width":18,"height":18,"viewBox":"0 0 40 40","aria-hidden":"true","className":"shrink-0","children":["$L2f","$L30","$L31"]}],"$L32"]}]]}],"$L33","$L34","$L35","$L36","$L37","$L38"]}]
+39:I[26029,["$2","$3"],"TocNav"]
+45:I[12491,["$2","$3"],"GuideDock"]
+46:I[1653,["$2","$3"],"TableSort"]
+:HL["/photos/roof-snow-georgia.webp","image",{"imageSrcSet":"/photos/roof-snow-georgia-card.webp 640w, /photos/roof-snow-georgia-sm.webp 768w, /photos/roof-snow-georgia-md.webp 1024w, /photos/roof-snow-georgia.webp 1600w","imageSizes":"(min-width: 1152px) 1152px, 100vw","fetchPriority":"high"}]
+2f:["$","circle",null,{"cx":"20","cy":"20","r":"18","fill":"none","stroke":"currentColor","strokeWidth":"2.5","strokeDasharray":"3 2.2"}]
+30:["$","circle",null,{"cx":"20","cy":"20","r":"12.5","fill":"var(--brand)"}]
+31:["$","path",null,{"d":"M14.5 20.5l3.8 3.8 7.4-8","fill":"none","stroke":"var(--on-brand)","strokeWidth":"3","strokeLinecap":"round","strokeLinejoin":"round"}]
+32:["$","span",null,{"children":["Official data: ","EIA · DOE · IRS"," · ",["$","$L4",null,{"href":"/methodology/","className":"link normal-case","children":"how we check"}]]}]
+33:["$","figure",null,{"className":"mt-8","children":[["$","$17",null,{"name":"photo-solar-panels-in-winter-by-state","share":"morph","default":"none","children":["$","img",null,{"src":"/photos/roof-snow-georgia.webp","srcSet":"/photos/roof-snow-georgia-card.webp 640w, /photos/roof-snow-georgia-sm.webp 768w, /photos/roof-snow-georgia-md.webp 1024w, /photos/roof-snow-georgia.webp 1600w","sizes":"(min-width: 1152px) 1152px, 100vw","width":1600,"height":900,"alt":"Rooftop solar panels in Hiram, Georgia, after a rare snow event","fetchPriority":"high","decoding":"async","className":"aspect-[16/9] w-full bg-surface-2 object-cover"}]}],["$","figcaption",null,{"className":"mt-2 border-l-2 border-brand pl-3 font-mono text-[0.68rem] leading-relaxed text-muted","children":["Rooftop solar panels in Hiram, Georgia, after a rare snow event",". ","Photo by Deidra Hodges. – U.S. Department of Energy from United States"," · ",["$","a",null,{"className":"link","href":"https://commons.wikimedia.org/wiki/File:Hodges_000369_171508_516320_4578_(36567567020).jpg","rel":"noopener license","target":"_blank","children":"Public domain"}]," · cropped · ",["$","a",null,{"className":"link","href":"https://commons.wikimedia.org/wiki/File:Hodges_000369_171508_516320_4578_(36567567020).jpg","rel":"noopener","target":"_blank","children":"Wikimedia Commons"}]]}]]}]
+3a:T1eac,<section class="short-answer" aria-labelledby="answer-label"><p class="short-answer-label" id="answer-label">The answer</p>
+<p>Solar panels keep working in winter; they make less. How much less depends on where you live. One kW of panels in Orlando makes 332 <a href="/glossary/#kilowatt-hour" class="gloss">kWh</a> over December, January and February and 395 kWh over June, July and August, a summer-to-winter ratio of 1.2. In Seattle the ratio is 3.3, and in Anchorage 6.6.</p>
+<p>Whether a weak winter costs you money depends less on the ratio than on how your utility settles credits. In our model, settling month by month instead of once a year added two years to the <a href="/glossary/#payback" class="gloss">payback</a> in Idaho and less than half a year in Alaska, the state with the darkest winter.</p>
+</section><h2 id="why-do-panels-make-less-in-winter">Why do panels make less in winter?</h2>
+<p>The sun is lower and the days are shorter. The U.S. Energy Information Administration (EIA) adds that &quot;Locations in lower latitudes and in arid climates generally receive higher amounts of insolation than other locations,&quot; where insolation is the sunlight reaching a surface, and that &quot;Clouds, dust, volcanic ash, and pollution in the atmosphere affect insolation levels at the surface.&quot; For winter, the key line is this one: &quot;Seasonal (monthly) variations in solar resources increase with increasing distance from the earth&#39;s equator.&quot;</p>
+<h2 id="how-big-is-the-winter-drop-in-my-state">How big is the winter drop in my state?</h2>
+<p>All 50 states and D.C., from the flattest year to the most uneven. Figures are kWh per kW of south-facing panels at a 20° pitch in each state&#39;s reference city (PVWatts v8, 14% losses). &quot;Winter share&quot; is the part of the year&#39;s output made in December through February.</p>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Data table"><table>
+<thead>
+<tr>
+<th>State</th>
+<th>Winter (Dec-Feb)</th>
+<th>Summer (Jun-Aug)</th>
+<th>Ratio</th>
+<th>Winter share</th>
+<th>January</th>
+<th>July</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Florida</td>
+<td>332</td>
+<td>395</td>
+<td>1.2</td>
+<td>21%</td>
+<td>117</td>
+<td>132</td>
+</tr>
+<tr>
+<td>Hawaii</td>
+<td>357</td>
+<td>447</td>
+<td>1.3</td>
+<td>22%</td>
+<td>126</td>
+<td>151</td>
+</tr>
+<tr>
+<td>Arizona</td>
+<td>356</td>
+<td>483</td>
+<td>1.4</td>
+<td>20%</td>
+<td>118</td>
+<td>156</td>
+</tr>
+<tr>
+<td>New Mexico</td>
+<td>360</td>
+<td>490</td>
+<td>1.4</td>
+<td>20%</td>
+<td>121</td>
+<td>162</td>
+</tr>
+<tr>
+<td>Louisiana</td>
+<td>286</td>
+<td>393</td>
+<td>1.4</td>
+<td>19%</td>
+<td>93</td>
+<td>131</td>
+</tr>
+<tr>
+<td>Georgia</td>
+<td>273</td>
+<td>396</td>
+<td>1.4</td>
+<td>20%</td>
+<td>92</td>
+<td>134</td>
+</tr>
+<tr>
+<td>South Carolina</td>
+<td>287</td>
+<td>417</td>
+<td>1.5</td>
+<td>20%</td>
+<td>101</td>
+<td>135</td>
+</tr>
+<tr>
+<td>Nevada</td>
+<td>339</td>
+<td>498</td>
+<td>1.5</td>
+<td>19%</td>
+<td>112</td>
+<td>161</td>
+</tr>
+<tr>
+<td>North Carolina</td>
+<td>282</td>
+<td>421</td>
+<td>1.5</td>
+<td>20%</td>
+<td>95</td>
+<td>144</td>
+</tr>
+<tr>
+<td>Colorado</td>
+<td>308</td>
+<td>467</td>
+<td>1.5</td>
+<td>19%</td>
+<td>100</td>
+<td>158</td>
+</tr>
+<tr>
+<td>Texas</td>
+<td>267</td>
+<td>408</td>
+<td>1.5</td>
+<td>19%</td>
+<td>93</td>
+<td>140</td>
+</tr>
+<tr>
+<td>Mississippi</td>
+<td>263</td>
+<td>404</td>
+<td>1.5</td>
+<td>19%</td>
+<td>97</td>
+<td>136</td>
+</tr>
+<tr>
+<td>Oklahoma</td>
+<td>296</td>
+<td>461</td>
+<td>1.6</td>
+<td>19%</td>
+<td>99</td>
+<td>153</td>
+</tr>
+<tr>
+<td>Arkansas</td>
+<td>270</td>
+<td>427</td>
+<td>1.6</td>
+<td>19%</td>
+<td>92</td>
+<td>144</td>
+</tr>
+<tr>
+<td>California</td>
+<td>320</td>
+<td>507</td>
+<td>1.6</td>
+<td>19%</td>
+<td>110</td>
+<td>171</td>
+</tr>
+<tr>
+<td>District of Columbia</td>
+<td>266</td>
+<td>425</td>
+<td>1.6</td>
+<td>19%</td>
+<td>89</td>
+<td>146</td>
+</tr>
+<tr>
+<td>Kansas</td>
+<td>292</td>
+<td>466</td>
+<td>1.6</td>
+<td>19%</td>
+<td>96</td>
+<td>157</td>
+</tr>
+<tr>
+<td>Maryland</td>
+<td>266</td>
+<td>425</td>
+<td>1.6</td>
+<td>19%</td>
+<td>90</td>
+<td>149</td>
+</tr>
+<tr>
+<td>Alabama</td>
+<td>246</td>
+<td>397</td>
+<td>1.6</td>
+<td>18%</td>
+<td>82</td>
+<td>133</td>
+</tr>
+<tr>
+<td>Wyoming</td>
+<td>290</td>
+<td>470</td>
+<td>1.6</td>
+<td>19%</td>
+<td>98</td>
+<td>157</td>
+</tr>
+<tr>
+<td>New Hampshire</td>
+<td>234</td>
+<td>383</td>
+<td>1.6</td>
+<td>19%</td>
+<td>77</td>
+<td>136</td>
+</tr>
+<tr>
+<td>Virginia</td>
+<td>262</td>
+<td>430</td>
+<td>1.6</td>
+<td>18%</td>
+<td>89</td>
+<td>147</td>
+</tr>
+<tr>
+<td>Missouri</td>
+<td>264</td>
+<td>439</td>
+<td>1.7</td>
+<td>18%</td>
+<td>87</td>
+<td>150</td>
+</tr>
+<tr>
+<td>Rhode Island</td>
+<td>237</td>
+<td>395</td>
+<td>1.7</td>
+<td>18%</td>
+<td>83</td>
+<td>138</td>
+</tr>
+<tr>
+<td>Pennsylvania</td>
+<td>250</td>
+<td>420</td>
+<td>1.7</td>
+<td>18%</td>
+<td>80</td>
+<td>146</td>
+</tr>
+<tr>
+<td>Tennessee</td>
+<td>239</td>
+<td>403</td>
+<td>1.7</td>
+<td>18%</td>
+<td>76</td>
+<td>138</td>
+</tr>
+<tr>
+<td>Connecticut</td>
+<td>225</td>
+<td>388</td>
+<td>1.7</td>
+<td>18%</td>
+<td>74</td>
+<td>137</td>
+</tr>
+<tr>
+<td>Maine</td>
+<td>236</td>
+<td>412</td>
+<td>1.7</td>
+<td>18%</td>
+<td>81</td>
+<td>141</td>
+</tr>
+<tr>
+<td>Massachusetts</td>
+<td>230</td>
+<td>402</td>
+<td>1.7</td>
+<td>18%</td>
+<td>81</td>
+<td>143</td>
+</tr>
+<tr>
+<td>New York</td>
+<td>233</td>
+<td>408</td>
+<td>1.7</td>
+<td>18%</td>
+<td>79</td>
+<td>141</td>
+</tr>
+<tr>
+<td>Delaware</td>
+<td>239</td>
+<td>418</td>
+<td>1.8</td>
+<td>17%</td>
+<td>77</td>
+<td>145</td>
+</tr>
+<tr>
+<td>New Jersey</td>
+<td>234</td>
+<td>412</td>
+<td>1.8</td>
+<td>18%</td>
+<td>74</td>
+<td>138</td>
+</tr>
+<tr>
+<td>Nebraska</td>
+<td>254</td>
+<td>448</td>
+<td>1.8</td>
+<td>18%</td>
+<td>84</td>
+<td>155</td>
+</tr>
+<tr>
+<td>Kentucky</td>
+<td>237</td>
+<td>425</td>
+<td>1.8</td>
+<td>17%</td>
+<td>80</td>
+<td>140</td>
+</tr>
+<tr>
+<td>Iowa</td>
+<td>241</td>
+<td>441</td>
+<td>1.8</td>
+<td>18%</td>
+<td>79</td>
+<td>158</td>
+</tr>
+<tr>
+<td>South Dakota</td>
+<td>246</td>
+<td>452</td>
+<td>1.8</td>
+<td>17%</td>
+<td>82</td>
+<td>164</td>
+</tr>
+<tr>
+<td>Minnesota</td>
+<td>231</td>
+<td>434</td>
+<td>1.9</td>
+<td>17%</td>
+<td>79</td>
+<td>157</td>
+</tr>
+<tr>
+<td>Indiana</td>
+<td>228</td>
+<td>436</td>
+<td>1.9</td>
+<td>17%</td>
+<td>77</td>
+<td>146</td>
+</tr>
+<tr>
+<td>West Virginia</td>
+<td>203</td>
+<td>398</td>
+<td>2</td>
+<td>16%</td>
+<td>64</td>
+<td>132</td>
+</tr>
+<tr>
+<td>Ohio</td>
+<td>212</td>
+<td>420</td>
+<td>2</td>
+<td>16%</td>
+<td>72</td>
+<td>144</td>
+</tr>
+<tr>
+<td>Vermont</td>
+<td>199</td>
+<td>396</td>
+<td>2</td>
+<td>16%</td>
+<td>65</td>
+<td>137</td>
+</tr>
+<tr>
+<td>Wisconsin</td>
+<td>216</td>
+<td>446</td>
+<td>2.1</td>
+<td>16%</td>
+<td>65</td>
+<td>158</td>
+</tr>
+<tr>
+<td>Utah</td>
+<td>234</td>
+<td>491</td>
+<td>2.1</td>
+<td>16%</td>
+<td>75</td>
+<td>166</td>
+</tr>
+<tr>
+<td>Illinois</td>
+<td>207</td>
+<td>442</td>
+<td>2.1</td>
+<td>16%</td>
+<td>66</td>
+<td>158</td>
+</tr>
+<tr>
+<td>Michigan</td>
+<td>200</td>
+<td>436</td>
+<td>2.2</td>
+<td>16%</td>
+<td>65</td>
+<td>152</td>
+</tr>
+<tr>
+<td>North Dakota</td>
+<td>196</td>
+<td>452</td>
+<td>2.3</td>
+<td>15%</td>
+<td>65</td>
+<td>160</td>
+</tr>
+<tr>
+<td>Montana</td>
+<td>200</td>
+<td>469</td>
+<td>2.3</td>
+<td>15%</td>
+<td>65</td>
+<td>166</td>
+</tr>
+<tr>
+<td>Idaho</td>
+<td>188</td>
+<td>520</td>
+<td>2.8</td>
+<td>13%</td>
+<td>55</td>
+<td>180</td>
+</tr>
+<tr>
+<td>Oregon</td>
+<td>134</td>
+<td>423</td>
+<td>3.2</td>
+<td>12%</td>
+<td>35</td>
+<td>155</td>
+</tr>
+<tr>
+<td>Washington</td>
+<td>128</td>
+<td>417</td>
+<td>3.3</td>
+<td>12%</td>
+<td>40</td>
+<td>143</td>
+</tr>
+<tr>
+<td>Alaska</td>
+<td>57</td>
+<td>372</td>
+<td>6.6</td>
+<td>6%</td>
+<td>14</td>
+<td>124</td>
+</tr>
+</tbody></table></div>
+<p>Your <a href="/solar-panels/">state page</a> shows the full monthly profile for its reference city, and <a href="/guides/how-much-electricity-does-a-solar-panel-produce/">how much electricity a solar panel produces</a> lists all 12 months for every state.</p>
+34:["$","div",null,{"className":"mt-10 grid gap-10 lg:grid-cols-[minmax(0,1fr)_15rem]","children":[["$","div",null,{"className":"min-w-0","children":[["$","$L39",null,{"items":[{"id":"why-do-panels-make-less-in-winter","text":"Why do panels make less in winter?"},{"id":"how-big-is-the-winter-drop-in-my-state","text":"How big is the winter drop in my state?"},{"id":"are-snowy-states-the-worst","text":"Are snowy states the worst?"},{"id":"does-a-weak-winter-hurt-my-savings","text":"Does a weak winter hurt my savings?"},{"id":"which-column-fits-each-of-these-states","text":"Which column fits each of these states?"},{"id":"should-i-buy-a-bigger-system-to-cover-winter","text":"Should I buy a bigger system to cover winter?"},{"id":"what-should-i-ask-my-utility","text":"What should I ask my utility?"},{"id":"winter-output-in-proportion","text":"Winter output in proportion"}],"variant":"mobile","minutes":10}],["$","div",null,{"className":"prose","data-sortable":"","dangerouslySetInnerHTML":{"__html":"$3a"}}],"$L3b","$L3c","$L3d","$L3e","$L3f",false,"$L40","$L41","$L42","$L43"]}],"$L44"]}]
+35:["$","$L45",null,{"hasToc":true}]
+36:["$","$L46",null,{}]
+37:["$","nav",null,{"aria-label":"More articles","className":"mt-20","children":[["$","div",null,{"className":"flex items-baseline justify-between gap-4 border-b-2 border-ink pb-2","children":[["$","h2",null,{"className":"kicker","children":"Keep reading"}],["$","$L4",null,{"href":"/guides/","className":"font-mono text-[0.72rem] uppercase tracking-wider no-underline hover:text-brand","children":"All articles →"}]]}],["$","ul",null,{"className":"mt-6 grid gap-6 md:grid-cols-3","children":[["$","li","how-much-electricity-does-a-solar-panel-produce",{"children":["$","div",null,{"className":"reveal h-full","children":["$","$L4",null,{"href":"/guides/how-much-electricity-does-a-solar-panel-produce/","className":"group flex h-full flex-col no-underline ","children":[["$","div",null,{"className":"relative aspect-[16/9] overflow-hidden bg-surface-2","children":[["$","$17",null,{"name":"photo-how-much-electricity-does-a-solar-panel-produce","share":"morph","default":"none","children":["$","img",null,{"src":"/photos/how-much-electricity-does-a-solar-panel-produce-card.webp","srcSet":"/photos/how-much-electricity-does-a-solar-panel-produce-card.webp 640w, /photos/how-much-electricity-does-a-solar-panel-produce-sm.webp 768w, /photos/how-much-electricity-does-a-solar-panel-produce-md.webp 1024w","sizes":"(min-width: 1024px) 360px, (min-width: 640px) 50vw, 100vw","alt":"","width":640,"height":360,"loading":"lazy","fetchPriority":"$undefined","decoding":"async","className":"absolute inset-0 h-full w-full object-cover grayscale-[15%] transition duration-500 group-hover:scale-[1.03] group-hover:grayscale-0 motion-reduce:transition-none"}]}],["$","span",null,{"className":"absolute bottom-0 left-0 bg-ink px-2 py-1 font-mono text-[0.66rem] uppercase tracking-wider text-paper","children":"Solar payback"}]]}],["$","div",null,{"className":"flex flex-1 flex-col border-t-2 border-ink mt-3 pt-3","children":[["$","p",null,{"className":"flex flex-wrap items-center gap-x-2 font-mono text-[0.68rem] uppercase tracking-wider text-muted","children":[false,["$","time",null,{"dateTime":"2026-11-16","children":"Nov 16, 2026"}],["$","span",null,{"aria-hidden":"true","children":"·"}],["$","span",null,{"children":[11," min"]}]]}],["$","h3",null,{"className":"mt-2 font-display font-extrabold leading-[1.02] group-hover:text-brand text-[1.35rem] [font-stretch:78%]","children":"How Much Electricity Does a Solar Panel Make Monthly?"}],["$","p",null,{"className":"mt-2 font-serif text-ink-2 line-clamp-3 text-[0.98rem]","children":"Month-by-month output per kW of solar panels for all 50 states and D.C., from PVWatts, plus how to scale it to one panel or a whole system."}],["$","span",null,{"className":"mt-auto pt-3 font-mono text-[0.7rem] uppercase tracking-wider text-ink group-hover:text-brand","children":"Read →"}]]}]]}]}]}],["$","li","oversized-solar-system-annual-true-up",{"children":["$","div",null,{"className":"reveal h-full","children":["$","$L4",null,{"href":"/guides/oversized-solar-system-annual-true-up/","className":"group flex h-full flex-col no-underline ","children":[["$","div",null,{"className":"relative aspect-[16/9] overflow-hidden bg-surface-2","children":[["$","$17",null,{"name":"photo-oversized-solar-system-annual-true-up","share":"morph","default":"none","children":["$","img",null,{"src":"/photos/oversized-solar-system-annual-true-up-card.webp","srcSet":"/photos/oversized-solar-system-annual-true-up-card.webp 640w, /photos/oversized-solar-system-annual-true-up-sm.webp 768w, /photos/oversized-solar-system-annual-true-up-md.webp 1024w","sizes":"(min-width: 1024px) 360px, (min-width: 640px) 50vw, 100vw","alt":"","width":640,"height":360,"loading":"lazy","fetchPriority":"$undefined","decoding":"async","className":"absolute inset-0 h-full w-full object-cover grayscale-[15%] transition duration-500 group-hover:scale-[1.03] group-hover:grayscale-0 motion-reduce:transition-none"}]}],["$","span",null,{"className":"absolute bottom-0 left-0 bg-ink px-2 py-1 font-mono text-[0.66rem] uppercase tracking-wider text-paper","children":"Planning a system"}]]}],"$L47"]}]}]}],"$L48"]}]]}]
+38:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BlogPosting\",\"headline\":\"Solar Panels in Winter: Output by State vs. Summer\",\"description\":\"Winter vs. summer solar output per kW for all 50 states and D.C., and what monthly instead of yearly credit settlement costs in 10 states.\",\"inLanguage\":\"en-US\",\"articleSection\":\"Planning a system\",\"wordCount\":2269,\"image\":[\"https://roofpayback.com/photos/roof-snow-georgia-og.jpg\",\"https://roofpayback.com/photos/roof-snow-georgia.webp\"],\"datePublished\":\"2026-10-12\",\"dateModified\":\"2026-12-02\",\"mainEntityOfPage\":\"https://roofpayback.com/guides/solar-panels-in-winter-by-state/\",\"author\":{\"@type\":\"Organization\",\"name\":\"RoofPayback editorial\",\"url\":\"https://roofpayback.com/about/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"RoofPayback\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://roofpayback.com/logo-wordmark.png\"}}}"}}]
+49:I[9441,["$2","$3"],"AdSlot"]
+3b:["$","div",null,{"className":"max-w-[var(--measure)]","children":["$","$L49",null,{"slot":"article"}]}]
+4a:T200e,<h2 id="are-snowy-states-the-worst">Are snowy states the worst?</h2>
+<p>Not by this measure. Minnesota, with a reputation for hard winters, has a ratio of 1.9 and makes 231 kWh per kW in winter, about the same as New York (233). The steepest drops are in the cloudy Pacific Northwest and Alaska, where Portland makes 35 kWh per kW in January and Anchorage 14.</p>
+<p>Snow lying on the panels is a separate loss that these modeled figures do not include, along with shade and your exact roof angle.</p>
+<h2 id="does-a-weak-winter-hurt-my-savings">Does a weak winter hurt my savings?</h2>
+<p>That depends on when your credits are settled. Under <a href="/glossary/#net-metering" class="gloss">net metering</a> or <a href="/glossary/#net-billing" class="gloss">net billing</a>, summer surplus becomes bill credit. If the utility carries credits forward and settles once a year, a sunny July can pay for a dark January. If it settles each month, credit beyond that month&#39;s bill is lost or paid at a low rate, and the winter months stand on their own.</p>
+<p>To see the size of the difference, we ran our example home (7 kW, 10,500 kWh a year, 40% used in daylight, $3,500 per kW, no incentives, September 2026 EIA prices, full retail credit) two ways. The yearly case lets credits offset up to a year of grid purchases. The monthly case is the strictest version: each month&#39;s credit can only offset that month&#39;s bill and the rest is forfeited.</p>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Data table"><table>
+<thead>
+<tr>
+<th>State</th>
+<th>Payback, yearly settlement</th>
+<th>Payback, monthly settlement</th>
+<th>Surplus kWh lost per year, monthly</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Idaho</td>
+<td>15.4 years</td>
+<td>17.4 years</td>
+<td>1,534</td>
+</tr>
+<tr>
+<td>Montana</td>
+<td>15.3 years</td>
+<td>16.2 years</td>
+<td>772</td>
+</tr>
+<tr>
+<td>Florida</td>
+<td>14.3 years</td>
+<td>14.8 years</td>
+<td>654</td>
+</tr>
+<tr>
+<td>Minnesota</td>
+<td>14 years</td>
+<td>14.5 years</td>
+<td>504</td>
+</tr>
+<tr>
+<td>Oregon</td>
+<td>17.8 years</td>
+<td>18.3 years</td>
+<td>357</td>
+</tr>
+<tr>
+<td>Maine</td>
+<td>8.2 years</td>
+<td>8.4 years</td>
+<td>355</td>
+</tr>
+<tr>
+<td>Washington</td>
+<td>19.2 years</td>
+<td>19.6 years</td>
+<td>342</td>
+</tr>
+<tr>
+<td>New York</td>
+<td>9.1 years</td>
+<td>9.3 years</td>
+<td>287</td>
+</tr>
+<tr>
+<td>Vermont</td>
+<td>10.9 years</td>
+<td>11 years</td>
+<td>189</td>
+</tr>
+<tr>
+<td>Alaska</td>
+<td>12.7 years</td>
+<td>12.9 years</td>
+<td>178</td>
+</tr>
+</tbody></table></div>
+<p>What decides the gap is not the ratio but how far summer production overshoots summer use. Boise&#39;s 7 kW system makes about as much in a year as the house uses, with a tall summer peak, so monthly settlement throws away a lot of June and July. Anchorage has the darkest winter, but a 7 kW system there makes only about 6,450 kWh a year, well short of the house&#39;s use, so its summer surplus is small. Florida loses some even with its flat year: in Orlando the example system already makes more than the house can use in a year.</p>
+<h2 id="which-column-fits-each-of-these-states">Which column fits each of these states?</h2>
+<p>The table above holds the credit at full retail so that only the settlement changes. The official rules for new customers differ on both counts:</p>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Data table"><table>
+<thead>
+<tr>
+<th>State</th>
+<th>What the official source says</th>
+<th>Closer to your case</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Idaho (Idaho Power)</td>
+<td>Net billing: every exported kWh is credited at a time-differentiated Export Credit Rate rather than the retail rate; legacy systems keep net metering</td>
+<td>Neither column: both assume full credit. At half credit, our assumption, the yearly case is 20.7 years</td>
+</tr>
+<tr>
+<td>Montana</td>
+<td>Excess kWh are credited to the next bill; credits still unused at the end of each 12-month period are surrendered without compensation</td>
+<td>Yearly settlement</td>
+</tr>
+<tr>
+<td>Florida (investor-owned utilities)</td>
+<td>Excess is credited against the next month&#39;s use and carried for up to 12 months; unused credits are paid at year-end at the as-available energy rate</td>
+<td>Yearly settlement</td>
+</tr>
+<tr>
+<td>Minnesota</td>
+<td>Systems under the size limit are billed only for net energy, and the owner can choose payment for net input at the utility&#39;s average retail energy rate</td>
+<td>Yearly settlement; cooperatives and municipal utilities may add a fee</td>
+</tr>
+<tr>
+<td>Oregon (Pacific Power)</td>
+<td>Monthly excess is carried forward as kWh credits at the full retail rate; credits left after the March billing period go to the low-income assistance program</td>
+<td>Yearly settlement, with the year ending in March</td>
+</tr>
+<tr>
+<td>Maine</td>
+<td>Net energy billing carries unused kWh credits forward; rules may make unused credits expire periodically</td>
+<td>Yearly settlement</td>
+</tr>
+<tr>
+<td>Washington</td>
+<td>Retail-rate net metering must be offered until June 30, 2029, or until a capacity threshold is reached; several utilities have reached it and a few have moved away from retail-rate crediting</td>
+<td>Yearly settlement if your utility still offers retail-rate net metering</td>
+</tr>
+<tr>
+<td>New York</td>
+<td>Excess generation is credited at the rate charged to the customer&#39;s service class; credit left at the end of the year is paid at avoided cost</td>
+<td>Yearly settlement</td>
+</tr>
+<tr>
+<td>Vermont</td>
+<td>Excess is credited at the end of each month at a blended residential rate, but new systems also carry a negative siting adjustor on every kWh they produce, and a further negative adjustor if the owner keeps the renewable energy credits</td>
+<td>Both columns overstate it. Half credit, a rough assumption, gives 14.2 years</td>
+</tr>
+<tr>
+<td>Alaska (rate-regulated utilities)</td>
+<td>Net excess energy in each monthly billing period is credited at the utility&#39;s non-firm power rate, updated quarterly; the dollar credits carry forward and do not expire</td>
+<td>Close to the monthly column, except that the surplus it shows as lost earns the non-firm rate instead of nothing</td>
+</tr>
+</tbody></table></div>
+<p>In the sunny-summer states where monthly settlement costs most, Idaho&#39;s rule changes the answer more than the season does: under net billing, a kWh exported in July earns the export rate whether or not the credit survives until January.</p>
+<h2 id="should-i-buy-a-bigger-system-to-cover-winter">Should I buy a bigger system to cover winter?</h2>
+<p>Usually not. Covering December in a state with a ratio above 2 takes a system that makes a large surplus from May to August. Under a yearly cap, the part of that surplus beyond a year&#39;s grid purchases earns nothing; under monthly settlement, even less of it counts. <a href="/guides/how-many-solar-panels-do-i-need/">How many solar panels do I need</a> shows how payback rises once a system passes 100% of use, and the <a href="/guides/oversized-solar-system-annual-true-up/">annual true-up guide</a> explains the yearly settlement.</p>
+<h2 id="what-should-i-ask-my-utility">What should I ask my utility?</h2>
+<ul>
+<li>Are credits carried forward month to month, and for how long?</li>
+<li>When is the settlement date, and what happens to leftover credit then?</li>
+<li>Is exported power credited at the retail rate or at a lower rate?</li>
+</ul>
+<p><a href="/guides/net-metering-vs-net-billing-payback/">Net metering vs. net billing</a> covers how the credit rate changes payback. With those answers, run your own numbers in the <a href="/solar-calculator/">solar calculator</a>, which uses the monthly profile and a yearly cap; if your utility settles monthly, expect a result closer to the second column above.</p>
+<h2 id="winter-output-in-proportion">Winter output in proportion</h2>
+<p>The farther from the equator, the bigger the swing, from 1.2 in Florida to 6.6 in Alaska. The swing itself rarely decides the investment. What decides it is whether credits earned in summer survive until winter, and whether the system was sized to the year&#39;s use rather than to its darkest month.</p>
+3c:["$","div",null,{"className":"prose prose-cont","data-sortable":"","dangerouslySetInnerHTML":{"__html":"$4a"}}]
+3d:["$","section",null,{"aria-labelledby":"limits-heading","className":"limits mt-10 max-w-[var(--measure)] border-l-4 border-cool bg-cool-soft p-5","children":[["$","h2",null,{"id":"limits-heading","className":"font-display text-xl font-bold [font-stretch:80%]","children":"What we don't know"}],["$","ul",null,{"className":"mt-3 list-disc space-y-1.5 pl-5 text-ink-2","children":[["$","li","Snow lying on the panels, shade and your exact roof angle are not in these modeled figures.",{"children":"Snow lying on the panels, shade and your exact roof angle are not in these modeled figures."}],["$","li","The monthly case forfeits all surplus beyond each month's bill, the strictest form of monthly settlement.",{"children":"The monthly case forfeits all surplus beyond each month's bill, the strictest form of monthly settlement."}],["$","li","The payback comparison runs full retail credit in all 10 states to isolate settlement timing; in Idaho, Vermont and Alaska the official rules pay less for some or all exports, so both columns overstate there.",{"children":"The payback comparison runs full retail credit in all 10 states to isolate settlement timing; in Idaho, Vermont and Alaska the official rules pay less for some or all exports, so both columns overstate there."}]]}]]}]
+3e:["$","div",null,{"className":"max-w-[var(--measure)] pb-8","children":["$","$L49",null,{"slot":"articleEnd"}]}]
+3f:["$","div",null,{"data-print":"hide","className":"flex flex-wrap items-center gap-2 text-sm mt-10 max-w-[var(--measure)] border-t border-line pt-6","children":[["$","span",null,{"className":"text-muted","children":"Share:"}],[["$","a","X",{"className":"chip","href":"https://twitter.com/intent/tweet?text=Solar%20Panels%20in%20Winter%3A%20Output%20by%20State%20vs.%20Summer&url=https%3A%2F%2Froofpayback.com%2Fguides%2Fsolar-panels-in-winter-by-state%2F","target":"_blank","rel":"noopener nofollow","children":"X"}],["$","a","Facebook",{"className":"chip","href":"https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Froofpayback.com%2Fguides%2Fsolar-panels-in-winter-by-state%2F","target":"_blank","rel":"noopener nofollow","children":"Facebook"}],["$","a","LinkedIn",{"className":"chip","href":"https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Froofpayback.com%2Fguides%2Fsolar-panels-in-winter-by-state%2F","target":"_blank","rel":"noopener nofollow","children":"LinkedIn"}],["$","a","Reddit",{"className":"chip","href":"https://www.reddit.com/submit?url=https%3A%2F%2Froofpayback.com%2Fguides%2Fsolar-panels-in-winter-by-state%2F&title=Solar%20Panels%20in%20Winter%3A%20Output%20by%20State%20vs.%20Summer","target":"_blank","rel":"noopener nofollow","children":"Reddit"}],["$","a","Email",{"className":"chip","href":"mailto:?subject=Solar%20Panels%20in%20Winter%3A%20Output%20by%20State%20vs.%20Summer&body=https%3A%2F%2Froofpayback.com%2Fguides%2Fsolar-panels-in-winter-by-state%2F","target":"_blank","rel":"noopener nofollow","children":"Email"}]]]}]
+40:["$","div",null,{"data-print":"hide","children":null}]
+41:["$","aside",null,{"data-print":"hide","className":"mt-10 flex max-w-[var(--measure)] flex-col gap-4 bg-band p-6 text-band-ink sm:flex-row sm:items-center sm:justify-between","children":[["$","div",null,{"children":[["$","p",null,{"className":"font-display text-2xl font-extrabold text-band-ink [font-stretch:72%]","children":"Run your own numbers"}],["$","p",null,{"className":"mt-1 text-sm text-band-ink/75","children":"Your state, your roof, your bill — results in seconds."}]]}],["$","$L4",null,{"href":"/solar-calculator/","className":"btn btn-signal shrink-0","children":"Open the calculator →"}]]}]
+42:["$","section",null,{"className":"mt-12 max-w-[var(--measure)] border-t border-line pt-6","children":[["$","h2",null,{"className":"kicker","children":"Sources"}],["$","ol",null,{"className":"mt-3 space-y-2 text-sm","children":[["$","li","https://pvwatts.nlr.gov/",{"className":"flex gap-3","children":[["$","span",null,{"className":"tabular-nums text-muted","children":[1,"."]}],["$","a",null,{"className":"link","href":"https://pvwatts.nlr.gov/","rel":"noopener","target":"_blank","children":"PVWatts Calculator"}]]}],["$","li","https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",{"className":"flex gap-3","children":[["$","span",null,{"className":"tabular-nums text-muted","children":[2,"."]}],["$","a",null,{"className":"link","href":"https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a","rel":"noopener","target":"_blank","children":"EIA Electric Power Monthly, Table 5.6.A"}]]}],["$","li","https://www.eia.gov/energyexplained/solar/where-solar-is-found.php",{"className":"flex gap-3","children":[["$","span",null,{"className":"tabular-nums text-muted","children":[3,"."]}],["$","a",null,{"className":"link","href":"https://www.eia.gov/energyexplained/solar/where-solar-is-found.php","rel":"noopener","target":"_blank","children":"EIA Energy Explained: Where solar is found and used"}]]}],["$","li","https://mca.legmt.gov/bills/mca/title_0690/chapter_0080/part_0060/section_0030/0690-0080-0060-0030.html",{"className":"flex gap-3","children":[["$","span",null,{"className":"tabular-nums text-muted","children":[4,"."]}],["$","a",null,{"className":"link","href":"https://mca.legmt.gov/bills/mca/title_0690/chapter_0080/part_0060/section_0030/0690-0080-0060-0030.html","rel":"noopener","target":"_blank","children":"Montana Code Annotated 2025, § 69-8-603 (Net metering calculation)"}]]}],["$","li","https://www.revisor.mn.gov/statutes/cite/216B.164",{"className":"flex gap-3","children":[["$","span",null,{"className":"tabular-nums text-muted","children":[5,"."]}],["$","a",null,{"className":"link","href":"https://www.revisor.mn.gov/statutes/cite/216B.164","rel":"noopener","target":"_blank","children":"Minnesota Statutes 2026, § 216B.164 (Cogeneration and small power production)"}]]}],["$","li","https://legislature.maine.gov/statutes/35-A/title35-Asec3209-A.html",{"className":"flex gap-3","children":[["$","span",null,{"className":"tabular-nums text-muted","children":[6,"."]}],["$","a",null,{"className":"link","href":"https://legislature.maine.gov/statutes/35-A/title35-Asec3209-A.html","rel":"noopener","target":"_blank","children":"Maine Legislature: 35-A M.R.S. § 3209-A (Net energy billing)"}]]}],["$","li","https://www.commerce.wa.gov/energy-policy/electricity-policy/nem/",{"className":"flex gap-3","children":[["$","span",null,{"className":"tabular-nums text-muted","children":[7,"."]}],["$","a",null,{"className":"link","href":"https://www.commerce.wa.gov/energy-policy/electricity-policy/nem/","rel":"noopener","target":"_blank","children":"Washington State Department of Commerce: Net energy metering"}]]}],["$","li","https://www.nysenate.gov/legislation/laws/PBS/66-J",{"className":"flex gap-3","children":[["$","span",null,{"className":"tabular-nums text-muted","children":[8,"."]}],["$","a",null,{"className":"link","href":"https://www.nysenate.gov/legislation/laws/PBS/66-J","rel":"noopener","target":"_blank","children":"New York State Senate: Public Service Law Section 66-J (Net energy metering)"}]]}],["$","li","https://puc.vermont.gov/sites/psbnew/files/documents/2026-biennial-final.pdf",{"className":"flex gap-3","children":[["$","span",null,{"className":"tabular-nums text-muted","children":[9,"."]}],["$","a",null,{"className":"link","href":"https://puc.vermont.gov/sites/psbnew/files/documents/2026-biennial-final.pdf","rel":"noopener","target":"_blank","children":"Vermont Public Utility Commission: 2026 Biennial Update of the Net-Metering Program (Case No. 26-0291-INV)"}]]}],["$","li","https://www.akleg.gov/basis/aac.asp?media=print&secStart=3.50.900&secEnd=3.50.996",{"className":"flex gap-3","children":["$L4b","$L4c"]}]]}]]}]
+43:["$","div",null,{"data-print":"hide","children":["$","section",null,{"aria-label":"Newsletter","className":"card reveal mt-12 max-w-[var(--measure)]","children":[["$","p",null,{"className":"font-display text-xl font-semibold","children":"Get new articles by email"}],["$","p",null,{"className":"mt-1 text-sm text-ink-2","children":"New articles and the monthly electricity price update. Unsubscribe anytime."}],["$","form",null,{"action":"https://buttondown.com/api/emails/embed-subscribe/muniz","method":"post","target":"_blank","rel":"noopener noreferrer","className":"flex gap-2 mt-4 flex-col sm:flex-row","children":[["$","label",null,{"className":"sr-only","htmlFor":"nl-email","children":"Email address"}],["$","div",null,{"className":"input-wrap flex-1","children":["$","input",null,{"id":"nl-email","name":"email","type":"email","required":true,"autoComplete":"email","placeholder":"you@example.com"}]}],["$","button",null,{"type":"submit","className":"btn shrink-0 ","children":"Subscribe"}]]}],["$","p",null,{"className":"mt-2 text-xs text-muted","children":["See our ",["$","$L4",null,{"className":"link","href":"/privacy/","children":"privacy policy"}],"."]}]]}]}]
+44:["$","$L39",null,{"items":"$34:props:children:0:props:children:0:props:items","variant":"desktop","minutes":10}]
+47:["$","div",null,{"className":"flex flex-1 flex-col border-t-2 border-ink mt-3 pt-3","children":[["$","p",null,{"className":"flex flex-wrap items-center gap-x-2 font-mono text-[0.68rem] uppercase tracking-wider text-muted","children":[false,["$","time",null,{"dateTime":"2026-10-20","children":"Oct 20, 2026"}],["$","span",null,{"aria-hidden":"true","children":"·"}],["$","span",null,{"children":[5," min"]}]]}],["$","h3",null,{"className":"mt-2 font-display font-extrabold leading-[1.02] group-hover:text-brand text-[1.35rem] [font-stretch:78%]","children":"Can a Solar System Be Too Big? Annual True-Up Explained"}],["$","p",null,{"className":"mt-2 font-serif text-ink-2 line-clamp-3 text-[0.98rem]","children":"Past a year of your use, extra panels make kWh nobody pays for. See uncredited kWh and payback by size in three states, and what real true-up rules do."}],["$","span",null,{"className":"mt-auto pt-3 font-mono text-[0.7rem] uppercase tracking-wider text-ink group-hover:text-brand","children":"Read →"}]]}]
+48:["$","li","east-west-facing-solar-panels",{"children":["$","div",null,{"className":"reveal h-full","children":["$","$L4",null,{"href":"/guides/east-west-facing-solar-panels/","className":"group flex h-full flex-col no-underline ","children":[["$","div",null,{"className":"relative aspect-[16/9] overflow-hidden bg-surface-2","children":[["$","$17",null,{"name":"photo-east-west-facing-solar-panels","share":"morph","default":"none","children":["$","img",null,{"src":"/photos/roof-pv-nevada-card.webp","srcSet":"/photos/roof-pv-nevada-card.webp 640w, /photos/roof-pv-nevada-sm.webp 768w, /photos/roof-pv-nevada-md.webp 1024w","sizes":"(min-width: 1024px) 360px, (min-width: 640px) 50vw, 100vw","alt":"","width":640,"height":360,"loading":"lazy","fetchPriority":"$undefined","decoding":"async","className":"absolute inset-0 h-full w-full object-cover grayscale-[15%] transition duration-500 group-hover:scale-[1.03] group-hover:grayscale-0 motion-reduce:transition-none"}]}],["$","span",null,{"className":"absolute bottom-0 left-0 bg-ink px-2 py-1 font-mono text-[0.66rem] uppercase tracking-wider text-paper","children":"Planning a system"}]]}],["$","div",null,{"className":"flex flex-1 flex-col border-t-2 border-ink mt-3 pt-3","children":[["$","p",null,{"className":"flex flex-wrap items-center gap-x-2 font-mono text-[0.68rem] uppercase tracking-wider text-muted","children":[false,["$","time",null,{"dateTime":"2026-10-12","children":"Oct 12, 2026"}],["$","span",null,{"aria-hidden":"true","children":"·"}],["$","span",null,{"children":[5," min"]}]]}],["$","h3",null,{"className":"mt-2 font-display font-extrabold leading-[1.02] group-hover:text-brand text-[1.35rem] [font-stretch:78%]","children":"East- or West-Facing Roof: Is Solar Still Worth It?"}],["$","p",null,{"className":"mt-2 font-serif text-ink-2 line-clamp-3 text-[0.98rem]","children":"East- or west-facing panels make about 14.5% to 14.8% less than south-facing ones. See the payback cost in five states and why weak export credit softens it."}],["$","span",null,{"className":"mt-auto pt-3 font-mono text-[0.7rem] uppercase tracking-wider text-ink group-hover:text-brand","children":"Read →"}]]}]]}]}]}]
+4b:["$","span",null,{"className":"tabular-nums text-muted","children":[10,"."]}]
+4c:["$","a",null,{"className":"link","href":"https://www.akleg.gov/basis/aac.asp?media=print&secStart=3.50.900&secEnd=3.50.996","rel":"noopener","target":"_blank","children":"Alaska Administrative Code, 3 AAC 50.900-50.949 (Net metering)"}]
+29:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#efebe1","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#121413","media":"(prefers-color-scheme: dark)"}]]
+4d:I[27201,["$2"],"IconMark"]
+26:null
+2c:[["$","title","0",{"children":"Solar Panels in Winter: Output by State vs. Summer | RoofPayback"}],["$","meta","1",{"name":"description","content":"Winter vs. summer solar output per kW for all 50 states and D.C., and what monthly instead of yearly credit settlement costs in 10 states."}],["$","meta","2",{"name":"robots","content":"index, follow, max-image-preview:large, max-snippet:-1"}],["$","meta","3",{"name":"google-adsense-account","content":"ca-pub-1368227516860314"}],["$","link","4",{"rel":"canonical","href":"https://roofpayback.com/guides/solar-panels-in-winter-by-state/"}],["$","link","5",{"rel":"alternate","hrefLang":"en-US","href":"https://roofpayback.com/guides/solar-panels-in-winter-by-state/"}],["$","link","6",{"rel":"alternate","hrefLang":"x-default","href":"https://roofpayback.com/guides/solar-panels-in-winter-by-state/"}],["$","link","7",{"rel":"alternate","type":"application/rss+xml","href":"https://roofpayback.com/feed.xml","title":"RoofPayback blog"}],["$","meta","8",{"property":"og:title","content":"Solar Panels in Winter: Output by State vs. Summer"}],["$","meta","9",{"property":"og:description","content":"Winter vs. summer solar output per kW for all 50 states and D.C., and what monthly instead of yearly credit settlement costs in 10 states."}],["$","meta","10",{"property":"og:url","content":"https://roofpayback.com/guides/solar-panels-in-winter-by-state/"}],["$","meta","11",{"property":"og:site_name","content":"RoofPayback"}],["$","meta","12",{"property":"og:locale","content":"en_US"}],["$","meta","13",{"property":"og:image","content":"https://roofpayback.com/photos/roof-snow-georgia-og.jpg"}],["$","meta","14",{"property":"og:image:width","content":"1200"}],["$","meta","15",{"property":"og:image:height","content":"630"}],["$","meta","16",{"property":"og:image:alt","content":"Rooftop solar panels in Hiram, Georgia, after a rare snow event"}],["$","meta","17",{"property":"og:type","content":"article"}],["$","meta","18",{"property":"article:published_time","content":"2026-10-12"}],["$","meta","19",{"property":"article:modified_time","content":"2026-12-02"}],["$","meta","20",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","21",{"name":"twitter:title","content":"Solar Panels in Winter: Output by State vs. Summer"}],["$","meta","22",{"name":"twitter:description","content":"Winter vs. summer solar output per kW for all 50 states and D.C., and what monthly instead of yearly credit settlement costs in 10 states."}],["$","meta","23",{"name":"twitter:image","content":"https://roofpayback.com/photos/roof-snow-georgia-og.jpg"}],["$","link","24",{"rel":"icon","href":"/favicon.ico?favicon.22-z5unlp2wxt.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","25",{"rel":"icon","href":"/icon.svg?icon.17yaby5adj_yx.svg","sizes":"any","type":"image/svg+xml"}],["$","link","26",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.1735pht5mccz5.png","sizes":"180x180","type":"image/png"}],["$","$L4d","27",{}]]
